@@ -1,0 +1,190 @@
+{
+  "users": {
+    "admin": {
+      "user_id": "admin1",
+      "username": "admin",
+      "password": "sha256$75eb7eb72f0dcc411dee81fbbe8b5c26$5799a07a07a58d7165ffe6b6d0c7f7be90f2fe3227c50feebdbee97c349a9cd0",
+      "full_name": "Tizim Administratori",
+      "role": "admin",
+      "created_at": "2026-06-26 14:13:34"
+    },
+    "Shahzoda": {
+      "user_id": "user_2",
+      "username": "Shahzoda",
+      "password": "sha256$8ab3bd3fface997b54de439ca264a511$f0d285c7c421b36be03b1247674c10f9d8ac8ff418ebbd65c88844b8357a83f5",
+      "full_name": "Kidirova Shahzoda",
+      "role": "student",
+      "created_at": "2026-06-26 14:13:34",
+      "student_id": "240421",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 95.0,
+          "date": "2026-01-15"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 100.0,
+          "date": "2026-01-15"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-01-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-01-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-01-15",
+          "status": "keldi"
+        }
+      ]
+    },
+    "teacher": {
+      "user_id": "user_3",
+      "username": "teacher",
+      "password": "sha256$62c77f8fd696e25e297cfa954e2c7925$9e74f7b3b7561a47dda8df68e5717e0da53803c256b6ed59743289af9e111723",
+      "full_name": "Doston Abdumajidov",
+      "role": "teacher",
+      "created_at": "2026-06-26 14:13:34",
+      "subject": "Programming"
+    },
+    "teacher2": {
+      "user_id": "user_4",
+      "username": "teacher2",
+      "password": "sha256$fd67287c1c16626d08c2bf9a55419dd6$fe8f61c83de922b288254706c6696ca20b9c2fc28ee41e86893fc886618347bd",
+      "full_name": "Muhammadsobir Turdaliyev",
+      "role": "teacher",
+      "created_at": "2026-06-26 14:13:34",
+      "subject": "Full stack"
+    },
+    "teacher3": {
+      "user_id": "user_5",
+      "username": "teacher3",
+      "password": "sha256$bb20f721a8f03e7739936a7ca21d2872$129395ed98e9ac5be5d8c6cac8e58eed7e09076edfb98d7e8fc068b7a5db7168",
+      "full_name": "Abdulaliz Hoshimov",
+      "role": "teacher",
+      "created_at": "2026-06-26 14:13:34",
+      "subject": "Syber Security"
+    },
+    "student": {
+      "user_id": "user_6",
+      "username": "student",
+      "password": "sha256$467d7cba2d41a34923584d10143ae9b9$661e0280f2045b1db5d4d740466e1c80bdffb395abb57cdd5130b5198624e4c0",
+      "full_name": "Latofat Tursunova",
+      "role": "student",
+      "created_at": "2026-06-26 14:13:34",
+      "student_id": "1234",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 100.0,
+          "date": "2026-01-15"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 100.0,
+          "date": "2026-01-15"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-01-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-01-15",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sardor": {
+      "user_id": "user_7",
+      "username": "sardor",
+      "password": "sha256$eefce9f33cad0a184eba0e2622fb03cc$77f3adda0fcf5c33c963fcb4f4b3f1f97050c866c1e00220768761558b4de9cc",
+      "full_name": "sardor dorsar",
+      "role": "student",
+      "created_at": "2026-06-26 14:13:34",
+      "student_id": "3",
+      "grades": [],
+      "attendance": []
+    }
+  },
+  "logs": [
+    "[2026-01-15 13:50:52] Tizim: Boshlang'ich admin yaratildi",
+    "[2026-01-15 13:52:22] admin: Tizimga kirdi",
+    "[2026-01-15 13:53:03] Admin: Yangi foydalanuvchi yaratildi: Shahzoda",
+    "[2026-01-15 13:53:03] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 13:53:13] admin: Tizimdan chiqdi",
+    "[2026-01-15 13:53:24] Shahzoda: Tizimga kirdi",
+    "[2026-01-15 13:53:27] Shahzoda: Talaba menyusi",
+    "[2026-01-15 13:53:33] Shahzoda: Tizimdan chiqdi",
+    "[2026-01-15 13:57:33] admin: Tizimga kirdi",
+    "[2026-01-15 13:57:37] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 13:58:26] Admin: Yangi foydalanuvchi yaratildi: teacher",
+    "[2026-01-15 13:58:26] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 13:58:46] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:07:29] admin: Tizimga kirdi",
+    "[2026-01-15 14:08:37] Admin: Yangi foydalanuvchi yaratildi: teacher2",
+    "[2026-01-15 14:08:37] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:09:15] Admin: Yangi foydalanuvchi yaratildi: teacher3",
+    "[2026-01-15 14:09:15] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:09:52] Admin: Yangi foydalanuvchi yaratildi: student",
+    "[2026-01-15 14:09:52] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:10:44] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:10:51] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:11:17] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:12:00] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:12:08] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:12:43] admin: Tizimdan chiqdi",
+    "[2026-01-15 14:13:19] teacher: Tizimga kirdi",
+    "[2026-01-15 14:13:34] teacher: Xatolik: O'qituvchi menyusi bajarilmadi - 'Storage' object has no attribute 'save_users'",
+    "[2026-01-15 14:17:59] teacher: Tizimga kirdi",
+    "[2026-01-15 14:18:08] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:18:32] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:18:38] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:19:14] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:19:34] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:19:57] teacher: Tizimdan chiqdi",
+    "[2026-01-15 14:20:19] Shahzoda: Tizimga kirdi",
+    "[2026-01-15 14:20:26] Shahzoda: Tizimdan chiqdi",
+    "[2026-01-15 14:20:35] admin: Tizimga kirdi",
+    "[2026-01-15 14:21:16] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:21:51] Admin: Hisobot yaratildi: hisobot_20260115_142151.txt",
+    "[2026-01-15 14:21:51] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 14:28:44] admin: Tizimdan chiqdi",
+    "[2026-01-15 14:28:56] teacher: Tizimga kirdi",
+    "[2026-01-15 14:29:11] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:29:21] teacher: O'qituvchi menyusi",
+    "[2026-01-15 14:29:26] teacher: Tizimdan chiqdi",
+    "[2026-01-15 14:29:41] teacher2: Tizimga kirdi",
+    "[2026-01-15 14:33:09] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:33:15] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:33:33] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:33:48] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:33:57] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:34:06] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:34:41] teacher2: O'qituvchi menyusi",
+    "[2026-01-15 14:34:46] teacher2: Tizimdan chiqdi",
+    "[2026-01-15 14:34:52] admin: Tizimga kirdi",
+    "[2026-01-15 14:35:26] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 16:34:29] Admin: Yangi foydalanuvchi yaratildi: sardor",
+    "[2026-01-15 16:34:29] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 16:34:56] admin: Yangi foydalanuvchi yaratish",
+    "[2026-01-15 16:42:25] teacher: Tizimga kirdi",
+    "[2026-01-15 16:42:39] teacher: O'qituvchi menyusi",
+    "[2026-01-18 11:53:31] admin: Tizimga kirdi",
+    "[2026-06-26 14:13:29] admin: Tizimga kirdi",
+    "[2026-06-26 14:13:34] admin: Tizimga kirdi",
+    "[2026-06-26 14:13:34] teacher: Tizimga kirdi",
+    "[2026-06-26 14:13:34] Shahzoda: Tizimga kirdi",
+    "[2026-06-26 14:13:34] Admin: Hisobot yaratildi: hisobot_20260626_141334.txt",
+    "[2026-06-26 14:19:23] admin: Tizimga kirdi",
+    "[2026-06-26 14:31:12] admin: Tizimga kirdi",
+    "[2026-06-26 14:35:41] admin: Tizimga kirdi"
+  ],
+  "last_updated": "2026-06-26 14:35:41"
+}

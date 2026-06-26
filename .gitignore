@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node/React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# IDEs & System
+.idea/
+.vscode/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Application generated files
+storage/hisobot_*.txt
+*.log
