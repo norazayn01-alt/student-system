@@ -1436,5 +1436,88 @@ th {
   to { transform: translateY(0); opacity: 1; }
 }
 
+/* ── Easy Grading Styles ────────────────────────────────────── */
+.grades-grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.class-select-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.grade-btn-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.grade-btn {
+  border: 2px solid transparent;
+  background: #f5f5f5;
+  color: var(--text-secondary);
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.grade-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Pass (2, 3) - Yellow styles */
+.grade-btn.pass-2, .grade-btn.pass-3 {
+  background: #fff8e1;
+  color: #b78103;
+  border-color: #ffe082;
+}
+.grade-btn.pass-2.active, .grade-btn.pass-3.active {
+  background: #ffc107;
+  color: #ffffff;
+  border-color: #ffb300;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.4);
+}
+
+/* Merit (4) - Light Green styles */
+.grade-btn.merit-4 {
+  background: #f1f8e9;
+  color: #558b2f;
+  border-color: #c5e1a5;
+}
+.grade-btn.merit-4.active {
+  background: #8bc34a;
+  color: #ffffff;
+  border-color: #7cb342;
+  box-shadow: 0 0 8px rgba(139, 195, 74, 0.4);
+}
+
+/* Distinction (5) - Green styles */
+.grade-btn.distinction-5 {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-color: #a5d6a7;
+}
+.grade-btn.distinction-5.active {
+  background: #4caf50;
+  color: #ffffff;
+  border-color: #43a047;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+}
+
+.grades-table td {
+  vertical-align: middle;
+}
+
+
 
 
