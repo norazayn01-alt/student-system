@@ -1176,3 +1176,94 @@ th {
     padding-top: 1.25rem;
   }
 }
+
+/* ── Interactive Attendance styles ───────────────────────────── */
+.class-selector-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.selector-label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.class-select {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 700;
+  color: var(--navy-dark);
+  background: var(--bg);
+  cursor: pointer;
+  outline: none;
+}
+
+.class-badge {
+  background: rgba(27, 136, 229, 0.1);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius);
+}
+
+.attendance-table th, 
+.attendance-table td {
+  vertical-align: middle;
+}
+
+.attendance-box {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.attendance-box:active {
+  transform: scale(0.9);
+}
+
+.attendance-box.green {
+  background-color: var(--success);
+}
+
+.attendance-box.yellow {
+  background-color: var(--warning);
+}
+
+.attendance-box.red {
+  background-color: var(--danger);
+}
+
+.badge-green {
+  background: #def7ec;
+  color: #03543f;
+}
+
+.badge-yellow {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-red {
+  background: #fde8e8;
+  color: #9b1c1c;
+}
+
+.attendance-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
