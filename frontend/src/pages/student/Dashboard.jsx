@@ -20,6 +20,16 @@ export default function StudentDashboard() {
   const gradesCount = profile?.grades?.length ?? 0
   const attendanceCount = profile?.attendance?.length ?? 0
 
+  const getGradeLabelAndClass = (score) => {
+    if (score === null || score === undefined || isNaN(score)) return { label: '-', class: 'badge-blue' }
+    const num = parseFloat(score)
+    if (num >= 90) return { label: 'Distinction (5)', class: 'badge-success' }
+    if (num >= 75) return { label: 'Merit (4)', class: 'badge-merit' }
+    if (num >= 60) return { label: 'Pass (3)', class: 'badge-warning' }
+    if (num >= 50) return { label: 'Pass (2)', class: 'badge-fail' }
+    return { label: `Fail (${score})`, class: 'badge-danger' }
+  }
+
   return (
     <div className="student-dashboard-container">
       <Alert message={error} />
@@ -64,7 +74,14 @@ export default function StudentDashboard() {
       <div className="stats-grid" style={{ marginBottom: '1.5rem' }}>
         <div className="stat-card">
           <span className="stat-label">O'rtacha baho</span>
-          <strong className="stat-value text-blue">{avgGrade}</strong>
+          <strong className="stat-value text-blue">
+            {avgGrade}%
+            {avgGrade > 0 && (
+              <span className={`badge ${getGradeLabelAndClass(avgGrade).class}`} style={{ marginLeft: '0.5rem', fontSize: '0.7rem', verticalAlign: 'middle' }}>
+                {getGradeLabelAndClass(avgGrade).label}
+              </span>
+            )}
+          </strong>
           <span className="stat-hint">O'zlashtirish ko'rsatkichi</span>
         </div>
         <div className="stat-card">
@@ -117,8 +134,8 @@ export default function StudentDashboard() {
                     <tr key={idx} className="choices-entered-row">
                       <td className="font-bold">{g.subject}</td>
                       <td>
-                        <span className={`badge ${g.grade >= 80 ? 'badge-success' : g.grade >= 60 ? 'badge-blue' : 'badge-danger'}`}>
-                          {g.grade} ball
+                        <span className={`badge ${getGradeLabelAndClass(g.grade).class}`}>
+                          {getGradeLabelAndClass(g.grade).label} ({g.grade}%)
                         </span>
                       </td>
                       <td className="muted">{g.date}</td>

@@ -1116,6 +1116,9 @@ input, select {
 .badge-success { background: #def7ec; color: #03543f; }
 .badge-danger { background: #fde8e8; color: #9b1c1c; }
 .badge-blue { background: #e1effe; color: #1e429f; }
+.badge-merit { background: #f1f8e9; color: #558b2f; }
+.badge-fail { background: #ffebee; color: #c62828; }
+.badge-warning { background: #fff8e1; color: #b78103; }
 
 .table-wrap {
   overflow-x: auto;

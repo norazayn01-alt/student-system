@@ -134,6 +134,16 @@ export default function TeacherStudents() {
     document.body.removeChild(link)
   }
 
+  const getGradeLabelAndClass = (score) => {
+    if (score === null || score === undefined || isNaN(score)) return { label: '-', class: 'badge-blue' }
+    const num = parseFloat(score)
+    if (num >= 90) return { label: 'Distinction (5)', class: 'badge-success' }
+    if (num >= 75) return { label: 'Merit (4)', class: 'badge-merit' }
+    if (num >= 60) return { label: 'Pass (3)', class: 'badge-warning' }
+    if (num >= 50) return { label: 'Pass (2)', class: 'badge-fail' }
+    return { label: `Fail (${score})`, class: 'badge-danger' }
+  }
+
   const allFilterOptions = [
     'Guruh: 9-A',
     'Guruh: 10-B',
@@ -301,7 +311,11 @@ export default function TeacherStudents() {
                     </td>
                     <td>{s.student_id}</td>
                     <td><span className="badge badge-blue">{s.class_group}</span></td>
-                    <td className="font-bold">{s.average_grade}</td>
+                    <td>
+                      <span className={`badge ${getGradeLabelAndClass(s.average_grade).class}`}>
+                        {getGradeLabelAndClass(s.average_grade).label} ({s.average_grade}%)
+                      </span>
+                    </td>
                     <td>{s.attendance_percentage}%</td>
                     <td>
                       <span className={`badge ${s.is_at_risk ? 'badge-danger' : 'badge-success'}`}>
