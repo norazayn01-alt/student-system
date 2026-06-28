@@ -108,15 +108,21 @@ class Student(User):
         full_name: str,
         student_id: str = "",
         created_at: Optional[str] = None,
+        class_group: str = "9-A",
     ):
         super().__init__(user_id, username, password, full_name, created_at)
         self._student_id = student_id
+        self._class_group = class_group
         self._grades: list = []
         self._attendance: list = []
 
     @property
     def student_id(self) -> str:
         return self._student_id
+
+    @property
+    def class_group(self) -> str:
+        return self._class_group
 
     @property
     def grades(self) -> list:
@@ -161,6 +167,7 @@ class Student(User):
     def to_dict(self) -> dict:
         data = super().to_dict()
         data["student_id"] = self._student_id
+        data["class_group"] = self._class_group
         data["grades"] = self._grades
         data["attendance"] = self._attendance
         return data
@@ -170,6 +177,7 @@ class Student(User):
         data.update(
             {
                 "student_id": self._student_id,
+                "class_group": self._class_group,
                 "grades": self._grades,
                 "attendance": self._attendance,
                 "average_grade": self.calculate_average(),

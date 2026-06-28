@@ -34,13 +34,9 @@ export default function TeacherAttendance() {
       .finally(() => setLoading(false))
   }, [])
 
-  // Segment students into 3 mock classes based on index modulo
+  // Filter students based on their actual database class group
   const getFilteredStudents = () => {
-    return students.filter((_, idx) => {
-      if (selectedClass === '9-A') return idx % 3 === 0
-      if (selectedClass === '10-B') return idx % 3 === 1
-      return idx % 3 === 2
-    })
+    return students.filter((s) => s.class_group === selectedClass)
   }
 
   // Cycles status: Keldi (Green) -> Kechikdi/Sababli (Yellow) -> Kelmadi (Red) -> Keldi

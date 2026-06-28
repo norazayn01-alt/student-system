@@ -61,6 +61,7 @@ class CreateUserRequest(BaseModel):
     full_name: str
     subject: str = ""
     student_id: str = ""
+    class_group: str = "9-A"
 
 
 class ResetPasswordRequest(BaseModel):
@@ -180,6 +181,7 @@ def create_user(data: CreateUserRequest, user: User = Depends(require_roles("adm
             full_name=data.full_name,
             subject=data.subject,
             student_id=data.student_id,
+            class_group=data.class_group,
         )
     except AppError as e:
         raise handle_app_error(e)

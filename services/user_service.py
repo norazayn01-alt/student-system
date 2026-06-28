@@ -28,6 +28,7 @@ class UserService:
         full_name: str,
         subject: str = "",
         student_id: str = "",
+        class_group: str = "9-A",
     ) -> dict:
         if role not in self.ROLES:
             raise ValidationError("Noto'g'ri rol tanlandi")
@@ -51,7 +52,7 @@ class UserService:
         elif role == "teacher":
             user = Teacher(user_id, username, password, full_name, subject)
         else:
-            user = Student(user_id, username, password, full_name, student_id)
+            user = Student(user_id, username, password, full_name, student_id, class_group=class_group)
 
         self.storage.add_user(user)
         self.storage.log_action("Admin", f"Yangi foydalanuvchi yaratildi: {username}")

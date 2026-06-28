@@ -59,6 +59,7 @@ class Storage:
                 user_data["full_name"],
                 user_data.get("student_id", ""),
                 created_at,
+                user_data.get("class_group", "9-A"),
             )
             student.set_grades(user_data.get("grades", []))
             student.set_attendance(user_data.get("attendance", []))

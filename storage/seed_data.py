@@ -19,9 +19,18 @@ LAST_NAMES_FEMALE = ["Karimova", "Aliyeva", "Sultonova", "Umarova", "Tursunova",
 
 SUBJECTS = ["Programming", "Full stack", "Syber Security", "Mathematics", "English", "Physics"]
 ATTENDANCE_STATUSES = ["keldi", "kelmadi", "sababli"]
+CLASSES = ["9-A", "10-B", "11-C"]
 
 def generate_fake_students(count=40):
     storage = Storage()
+    
+    # 1. Clean up old non-default generated test users to start fresh
+    default_usernames = {"admin", "Shahzoda", "teacher", "teacher2", "teacher3", "student"}
+    to_remove = [uname for uname in storage.users if uname not in default_usernames]
+    for uname in to_remove:
+        del storage.users[uname]
+    print(f"Cleared {len(to_remove)} old test users.")
+    storage.save_data()
     
     # Let's find existing student IDs to prevent duplicates
     existing_student_ids = set()
@@ -52,6 +61,9 @@ def generate_fake_students(count=40):
         if student_id in existing_student_ids:
             continue
             
+        # Select random class group
+        class_group = random.choice(CLASSES)
+        
         # Create student object
         user_id = f"user_{len(storage.users) + 1}"
         student = Student(
@@ -60,7 +72,8 @@ def generate_fake_students(count=40):
             password="student123", # Raw password, storage.add_user will hash it automatically
             full_name=full_name,
             student_id=student_id,
-            created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            class_group=class_group
         )
         
         # Add random grades (between 2 and 6 grades per student)
@@ -84,10 +97,10 @@ def generate_fake_students(count=40):
         storage.add_user(student)
         existing_student_ids.add(student_id)
         new_students_added += 1
-        print(f"Added: {full_name} (@{username}) - ID: {student_id}")
+        print(f"Added: {full_name} (@{username}) - ID: {student_id} - Class: {class_group}")
 
     # Log action
-    storage.log_action("Tizim", f"40 ta yangi fake talaba ma'lumotlari qo'shildi")
+    storage.log_action("Tizim", f"40 ta yangi klasslarga taqsimlangan fake talaba ma'lumotlari qo'shildi")
     print(f"Muvaffaqiyatli: {count} ta talaba ma'lumotlar bazasiga qo'shildi ✅")
 
 if __name__ == "__main__":
