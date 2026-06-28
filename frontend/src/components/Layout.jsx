@@ -74,9 +74,6 @@ export default function Layout({ title, navItems }) {
           <div className="user-profile-menu">
             <div className="avatar-circle">{user.full_name?.charAt(0) || '?'}</div>
             <span className="profile-name">{user.full_name}</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
-              <path d="M7 10l5 5 5-5z"/>
-            </svg>
           </div>
         </div>
       </header>
