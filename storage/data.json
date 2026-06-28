@@ -40,6 +40,10 @@
         {
           "date": "2026-01-15",
           "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
         }
       ]
     },
@@ -100,17 +104,6 @@
           "status": "keldi"
         }
       ]
-    },
-    "sardor": {
-      "user_id": "user_7",
-      "username": "sardor",
-      "password": "sha256$eefce9f33cad0a184eba0e2622fb03cc$77f3adda0fcf5c33c963fcb4f4b3f1f97050c866c1e00220768761558b4de9cc",
-      "full_name": "sardor dorsar",
-      "role": "student",
-      "created_at": "2026-06-26 14:13:34",
-      "student_id": "3",
-      "grades": [],
-      "attendance": []
     }
   },
   "logs": [
@@ -184,7 +177,13 @@
     "[2026-06-26 14:13:34] Admin: Hisobot yaratildi: hisobot_20260626_141334.txt",
     "[2026-06-26 14:19:23] admin: Tizimga kirdi",
     "[2026-06-26 14:31:12] admin: Tizimga kirdi",
-    "[2026-06-26 14:35:41] admin: Tizimga kirdi"
+    "[2026-06-26 14:35:41] admin: Tizimga kirdi",
+    "[2026-06-26 14:41:29] Admin: Foydalanuvchi o'chirildi: sardor",
+    "[2026-06-26 14:41:55] admin: Tizimdan chiqdi",
+    "[2026-06-26 14:42:06] Shahzoda: Tizimga kirdi",
+    "[2026-06-26 14:42:26] Shahzoda: Tizimdan chiqdi",
+    "[2026-06-26 14:42:35] teacher: Tizimga kirdi",
+    "[2026-06-26 14:42:58] teacher: Davomat belgilandi: 240421 - keldi"
   ],
-  "last_updated": "2026-06-26 14:35:41"
+  "last_updated": "2026-06-26 14:42:58"
 }
