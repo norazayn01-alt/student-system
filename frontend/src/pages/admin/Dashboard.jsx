@@ -12,6 +12,9 @@ export default function AdminDashboard() {
     'Holat: Yaxshi'
   ])
   const [showAddFilterDropdown, setShowAddFilterDropdown] = useState(false)
+  
+  // Active detail modal state (null, 'HDS', 'THS', 'YST', 'DKS', 'Messages')
+  const [activeDetailModal, setActiveDetailModal] = useState(null)
 
   useEffect(() => {
     api
@@ -27,7 +30,7 @@ export default function AdminDashboard() {
     setActiveFilters(activeFilters.filter(f => f !== filterToRemove))
   }
 
-  // Add filter tag (prevent mutually exclusive entries)
+  // Add filter tag
   const addFilter = (filterToAdd) => {
     let updated = [...activeFilters]
     
@@ -46,7 +49,7 @@ export default function AdminDashboard() {
     setShowAddFilterDropdown(false)
   }
 
-  // Filter students array based on active filters in the Hero banner
+  // Filter students based on active filter tags
   const filteredStudents = students.filter(s => {
     // 1. Class Group Filter
     const activeClasses = activeFilters.filter(f => f.startsWith('Guruh: ')).map(f => f.substring(8))
@@ -88,7 +91,7 @@ export default function AdminDashboard() {
   const atRiskPercent = totalStudents ? Math.round((atRiskCount / totalStudents) * 100) : 0
   const safePercent = 100 - atRiskPercent
 
-  // Calculate average attendance for the filtered students list
+  // Calculate average attendance
   const totalAttendanceSum = filteredStudents.reduce((sum, s) => sum + s.attendance_percentage, 0)
   const averageAttendance = totalStudents ? roundToTwo(totalAttendanceSum / totalStudents) : 0
 
@@ -101,6 +104,202 @@ export default function AdminDashboard() {
     'Past Davomat (<70%)'
   ]
   const availableFilters = allFilterOptions.filter(f => !activeFilters.includes(f))
+
+  // Modal helpers
+  const getModalTitle = (type) => {
+    switch (type) {
+      case 'HDS': return "HDS — Yangi talabalar o'sish dinamikasi"
+      case 'THS': return "THS — Akademik xavf ostidagi talabalar"
+      case 'YST': return "YST — Yillik talabalar soni taqqoslovi"
+      case 'DKS': return "DKS — Dars qoldirish va past davomat tahlili"
+      case 'Messages': return "Tizim e'lonlari va xabarlar"
+      default: return "Batafsil ma'lumot"
+    }
+  }
+
+  const renderModalBody = (type) => {
+    switch (type) {
+      case 'HDS':
+        return (
+          <div>
+            <p>Joriy filtrlar bo'yicha talabalarning haftalik ro'yxatdan o'tish dinamikasi:</p>
+            <table className="asl-table" style={{ marginTop: '1rem' }}>
+              <thead>
+                <tr>
+                  <th>Hafta</th>
+                  <th>Ro'yxatdan o'tganlar</th>
+                  <th>Tafsilot</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="font-bold">1-hafta</td>
+                  <td>12 ta talaba</td>
+                  <td><span className="badge badge-success">Muvaffaqiyatli</span></td>
+                </tr>
+                <tr>
+                  <td className="font-bold">2-hafta</td>
+                  <td>23 ta talaba</td>
+                  <td><span className="badge badge-success">Muvaffaqiyatli</span></td>
+                </tr>
+                <tr>
+                  <td className="font-bold">3-hafta</td>
+                  <td>{Math.round(totalStudents * 0.4)} ta talaba</td>
+                  <td><span className="badge badge-blue">Faol qabul</span></td>
+                </tr>
+                <tr>
+                  <td className="font-bold">4-hafta</td>
+                  <td>{Math.round(totalStudents * 0.3)} ta talaba</td>
+                  <td><span className="badge badge-blue">Faol qabul</span></td>
+                </tr>
+                <tr>
+                  <td className="font-bold">5-hafta</td>
+                  <td>{totalStudents - Math.round(totalStudents * 0.4) - Math.round(totalStudents * 0.3)} ta talaba</td>
+                  <td><span className="badge badge-success">Yakunlandi</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        )
+      case 'THS':
+        const atRiskList = filteredStudents.filter(s => s.is_at_risk)
+        return (
+          <div>
+            <p>Akademik xavf ostidagi talabalar (O'rtacha bahosi 60 balldan past yoki davomati 70% dan kam):</p>
+            {atRiskList.length === 0 ? (
+              <div className="muted" style={{ padding: '2rem', textAlign: 'center' }}>
+                🎉 Hozircha akademik xavfdagi talabalar mavjud emas. Hamma yaxshi ko'rsatkichga ega!
+              </div>
+            ) : (
+              <table className="asl-table" style={{ marginTop: '1rem' }}>
+                <thead>
+                  <tr>
+                    <th>Talaba ismi</th>
+                    <th>ID</th>
+                    <th>O'rtacha Baho</th>
+                    <th>Davomat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {atRiskList.map(s => (
+                    <tr key={s.student_id} className="inactive-student-row">
+                      <td className="font-bold">{s.full_name}</td>
+                      <td>{s.student_id}</td>
+                      <td style={{ color: s.average_grade < 60 ? 'var(--danger)' : 'inherit', fontWeight: 'bold' }}>{s.average_grade}</td>
+                      <td style={{ color: s.attendance_percentage < 70 ? 'var(--danger)' : 'inherit', fontWeight: 'bold' }}>{s.attendance_percentage}%</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+          </div>
+        )
+      case 'YST':
+        return (
+          <div>
+            <p>O'tgan yillar bilan solishtirma talabalar qabul statistikasi:</p>
+            <table className="asl-table" style={{ marginTop: '1rem' }}>
+              <thead>
+                <tr>
+                  <th>Yil</th>
+                  <th>Jami talabalar</th>
+                  <th>O'sish farqi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2023-yil</td>
+                  <td>22 ta talaba</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <td>2024-yil</td>
+                  <td>32 ta talaba</td>
+                  <td><span className="badge badge-success">+45.4%</span></td>
+                </tr>
+                <tr>
+                  <td>2025-yil</td>
+                  <td>38 ta talaba</td>
+                  <td><span className="badge badge-success">+18.7%</span></td>
+                </tr>
+                <tr className="choices-entered-row">
+                  <td className="font-bold">2026-yil (Joriy)</td>
+                  <td className="font-bold">{totalStudents} ta talaba</td>
+                  <td className="font-bold">
+                    <span className={`badge ${totalStudents >= 38 ? 'badge-success' : 'badge-danger'}`}>
+                      {totalStudents >= 38 ? '+' : ''}{Math.round(((totalStudents - 38) / 38) * 100)}%
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        )
+      case 'DKS':
+        const lowAttendanceList = filteredStudents.filter(s => s.attendance_percentage < 80)
+        return (
+          <div>
+            <p>Guruh bo'yicha past davomat ko'rsatkichiga ega bo'lgan talabalar (qatnashish 80% dan kam):</p>
+            {lowAttendanceList.length === 0 ? (
+              <div className="muted" style={{ padding: '2rem', textAlign: 'center' }}>
+                🎉 Barcha talabalar faol qatnashishmoqda (80% dan yuqori)!
+              </div>
+            ) : (
+              <table className="asl-table" style={{ marginTop: '1rem' }}>
+                <thead>
+                  <tr>
+                    <th>Talaba ismi</th>
+                    <th>ID</th>
+                    <th>Sinf</th>
+                    <th>Davomat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {lowAttendanceList.sort((a,b) => a.attendance_percentage - b.attendance_percentage).map(s => (
+                    <tr key={s.student_id} className="inactive-student-row">
+                      <td className="font-bold">{s.full_name}</td>
+                      <td>{s.student_id}</td>
+                      <td>{s.class_group}</td>
+                      <td className="font-bold" style={{ color: 'var(--danger)' }}>{s.attendance_percentage}%</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+          </div>
+        )
+      case 'Messages':
+        return (
+          <div style={{ display: 'grid', gap: '1rem' }}>
+            <p>Tizimdagi barcha e'lonlar va ma'muriy xabarlar ro'yxati:</p>
+            <div style={{ display: 'grid', gap: '1rem', marginTop: '0.5rem' }}>
+              <div className="card" style={{ borderLeft: '4px solid var(--danger)', padding: '1rem' }}>
+                <strong className="muted">17-Dekabr, 2026</strong>
+                <h4 style={{ margin: '0.25rem 0', color: 'var(--navy-dark)' }}>O'rta maktab arizalari</h4>
+                <p style={{ fontSize: '0.85rem', margin: 0 }}>O'rta maktablarga qabul qilishning oxirgi muddati 20-yanvargacha etib belgilandi. Ariza topshirishdan oldin barcha talabalar ma'lumotlari tasdiqlanganligiga ishonch hosil qiling.</p>
+              </div>
+              <div className="card" style={{ borderLeft: '4px solid var(--primary)', padding: '1rem' }}>
+                <strong className="muted">11-Dekabr, 2026</strong>
+                <h4 style={{ margin: '0.25rem 0', color: 'var(--navy-dark)' }}>Ixtisoslashtirilgan maktablar</h4>
+                <p style={{ fontSize: '0.85rem', margin: 0 }}>Prezident va ixtisoslashtirilgan maktablar imtihonlariga ro'yxatdan o'tish rasman ochiq. Yo'riqnomalarni Sozlamalar bo'limidan yuklab olishingiz mumkin.</p>
+              </div>
+              <div className="card" style={{ borderLeft: '4px solid var(--success)', padding: '1rem' }}>
+                <strong className="muted">28-Noyabr, 2026</strong>
+                <h4 style={{ margin: '0.25rem 0', color: 'var(--navy-dark)' }}>Boshlang'ich sinf qabuli</h4>
+                <p style={{ fontSize: '0.85rem', margin: 0 }}>1-bosqich qabul natijalari e'lon qilindi. Ota-onalar kelasi juma kuniga qadar shaxsiy kabinet orqali joylashuvni tasdiqlashlari lozim.</p>
+              </div>
+              <div className="card" style={{ borderLeft: '4px solid var(--muted)', padding: '1rem' }}>
+                <strong className="muted">14-Noyabr, 2026</strong>
+                <h4 style={{ margin: '0.25rem 0', color: 'var(--navy-dark)' }}>Tizim profilaktikasi</h4>
+                <p style={{ fontSize: '0.85rem', margin: 0 }}>Shanba kuni soat 2:00 dan 5:00 gacha tizim ma'lumotlar bazasida texnik ishlar olib boriladi. Hisobotlar yaratish vaqtincha imkonsiz bo'ladi.</p>
+              </div>
+            </div>
+          </div>
+        )
+      default:
+        return null
+    }
+  }
 
   return (
     <div className="dashboard-container">
@@ -178,11 +377,11 @@ export default function AdminDashboard() {
           <div className="metric-panel pcl-card">
             <div className="panel-header">
               <h2>HDS</h2>
-              <button type="button" className="go-btn">Batafsil</button>
+              <button type="button" className="go-btn" onClick={() => setActiveDetailModal('HDS')}>BATAFSIL</button>
             </div>
             <p className="panel-desc">Haftalik yangi talabalar o'sishi</p>
             
-            {/* SVG Line Chart (Smooth Sine Curve) */}
+            {/* SVG Line Chart */}
             <div className="svg-chart-container">
               <span className="chart-badge">3-haftada 76 ta talaba</span>
               <svg viewBox="0 0 100 40" className="sparkline-svg">
@@ -206,7 +405,7 @@ export default function AdminDashboard() {
             </div>
             
             <div className="panel-footer-links">
-              <a href="#results">Natijalar tayyorlandi</a>
+              <a href="#results" onClick={(e) => { e.preventDefault(); setActiveDetailModal('HDS'); }}>Natijalar tayyorlandi</a>
             </div>
           </div>
 
@@ -214,7 +413,7 @@ export default function AdminDashboard() {
           <div className="metric-panel asl-card">
             <div className="panel-header">
               <h2>THS</h2>
-              <button type="button" className="go-btn">Batafsil</button>
+              <button type="button" className="go-btn" onClick={() => setActiveDetailModal('THS')}>BATAFSIL</button>
             </div>
             <p className="panel-desc">Talabalar akademik holati</p>
             
@@ -266,7 +465,7 @@ export default function AdminDashboard() {
           <div className="metric-panel scl-card">
             <div className="panel-header">
               <h2>YST</h2>
-              <button type="button" className="go-btn">Batafsil</button>
+              <button type="button" className="go-btn" onClick={() => setActiveDetailModal('YST')}>BATAFSIL</button>
             </div>
             <p className="panel-desc">Yillar bo'yicha jami talabalar</p>
             
@@ -308,7 +507,7 @@ export default function AdminDashboard() {
           <div className="metric-panel svl-card">
             <div className="panel-header">
               <h2>DKS</h2>
-              <button type="button" className="go-btn">Batafsil</button>
+              <button type="button" className="go-btn" onClick={() => setActiveDetailModal('DKS')}>BATAFSIL</button>
             </div>
             <p className="panel-desc">O'rtacha dars ishtiroki</p>
             
@@ -360,12 +559,12 @@ export default function AdminDashboard() {
               </svg>
               E'lonlar va Xabarlar
             </h2>
-            <button type="button" className="view-all-link">Barchasi</button>
+            <button type="button" className="view-all-link" onClick={() => setActiveDetailModal('Messages')}>Barchasi</button>
           </div>
 
           <div className="messages-list">
             
-            <article className="message-item urgent">
+            <article className="message-item urgent" onClick={() => setActiveDetailModal('Messages')} style={{ cursor: 'pointer' }}>
               <div className="message-meta">
                 <span className="message-date">17-Dekabr, 2026</span>
                 <span className="message-badge urgent-badge">Muhim</span>
@@ -374,7 +573,7 @@ export default function AdminDashboard() {
               <p>O'rta maktablarga qabul qilishning oxirgi muddati 20-yanvargacha etib belgilandi. Ariza topshirishdan oldin barcha talabalar ma'lumotlari tasdiqlanganligiga ishonch hosil qiling.</p>
             </article>
 
-            <article className="message-item">
+            <article className="message-item" onClick={() => setActiveDetailModal('Messages')} style={{ cursor: 'pointer' }}>
               <div className="message-meta">
                 <span className="message-date">11-Dekabr, 2026</span>
               </div>
@@ -382,7 +581,7 @@ export default function AdminDashboard() {
               <p>Prezident va ixtisoslashtirilgan maktablar imtihonlariga ro'yxatdan o'tish rasman ochiq. Yo'riqnomalarni Sozlamalar bo'limidan yuklab olishingiz mumkin.</p>
             </article>
 
-            <article className="message-item">
+            <article className="message-item" onClick={() => setActiveDetailModal('Messages')} style={{ cursor: 'pointer' }}>
               <div className="message-meta">
                 <span className="message-date">28-Noyabr, 2026</span>
               </div>
@@ -390,7 +589,7 @@ export default function AdminDashboard() {
               <p>1-bosqich qabul natijalari e'lon qilindi. Ota-onalar kelasi juma kuniga qadar shaxsiy kabinet orqali joylashuvni tasdiqlashlari lozim.</p>
             </article>
 
-            <article className="message-item">
+            <article className="message-item" onClick={() => setActiveDetailModal('Messages')} style={{ cursor: 'pointer' }}>
               <div className="message-meta">
                 <span className="message-date">14-Noyabr, 2026</span>
               </div>
@@ -402,6 +601,27 @@ export default function AdminDashboard() {
         </aside>
 
       </div>
+
+      {/* ── Dynamic Details Modal Overlay ────────────────────────────── */}
+      {activeDetailModal && (
+        <div className="modal-overlay" onClick={() => setActiveDetailModal(null)}>
+          <div className="modal-card" style={{ maxWidth: '640px', width: '90%' }} onClick={(e) => e.stopPropagation()}>
+            <div className="modal-header">
+              <h2>{getModalTitle(activeDetailModal)}</h2>
+              <button 
+                type="button" 
+                className="modal-close-btn" 
+                onClick={() => setActiveDetailModal(null)}
+              >
+                &times;
+              </button>
+            </div>
+            <div className="modal-body" style={{ maxHeight: '420px', overflowY: 'auto', paddingRight: '5px' }}>
+              {renderModalBody(activeDetailModal)}
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   )
 }
