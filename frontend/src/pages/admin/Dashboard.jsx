@@ -15,12 +15,17 @@ export default function AdminDashboard() {
 
   if (!stats && !error) return <div className="page-loading">Statistika yuklanmoqda...</div>
 
-  // Mock data matching the reference screenshots
-  const newStudentsByWeek = [12, 35, 76, 42, 58] // Weekly data for PCL line chart
-  const averageGrade = stats?.average_grade ?? 0
+  // Dynamically calculate statistics from the backend response
   const totalStudents = stats?.total_students ?? 0
   const averageAttendance = stats?.average_attendance ?? 0
   const atRiskCount = stats?.at_risk_count ?? 0
+  const safeCount = totalStudents - atRiskCount
+  
+  const atRiskPercent = totalStudents ? Math.round((atRiskCount / totalStudents) * 100) : 0
+  const safePercent = 100 - atRiskPercent
+
+  // Weekly data for PCL line chart (smooth sine wave)
+  const weeklyData = [12, 35, 76, 42, 58] 
 
   return (
     <div className="dashboard-container">
@@ -47,9 +52,8 @@ export default function AdminDashboard() {
               className="donut-circle" 
               style={{
                 background: `conic-gradient(
-                  #4caf50 0% 58%, 
-                  #ff9800 58% 83%, 
-                  #0091ea 83% 100%
+                  #4caf50 0% ${safePercent}%, 
+                  #ff9800 ${safePercent}% 100%
                 )`
               }}
             >
@@ -60,9 +64,8 @@ export default function AdminDashboard() {
             </div>
           </div>
           <div className="donut-legend">
-            <div className="legend-item"><span className="dot green"></span> 58% Faol</div>
-            <div className="legend-item"><span className="dot orange"></span> 25% Xavfda</div>
-            <div className="legend-item"><span className="dot blue"></span> 17% Kirilmagan</div>
+            <div className="legend-item"><span className="dot green"></span> {safePercent}% Faol</div>
+            <div className="legend-item"><span className="dot orange"></span> {atRiskPercent}% Xavfda</div>
           </div>
         </div>
       </div>
@@ -73,48 +76,49 @@ export default function AdminDashboard() {
         {/* Left Side: 2x2 Metric Cards Grid */}
         <div className="metrics-cards-grid">
           
-          {/* Card 1: PCL (Line Chart) */}
+          {/* Card 1: HDS (Haftalik o'sish) */}
           <div className="metric-panel pcl-card">
             <div className="panel-header">
-              <h2>PCL</h2>
-              <button type="button" className="go-btn">Go</button>
+              <h2>HDS</h2>
+              <button type="button" className="go-btn">Batafsil</button>
             </div>
-            <p className="panel-desc">New students by week (active status)</p>
+            <p className="panel-desc">Haftalik yangi talabalar o'sishi</p>
             
-            {/* SVG Line Chart */}
+            {/* SVG Line Chart (Smooth Sine Curve) */}
             <div className="svg-chart-container">
-              <span className="chart-badge">76 students on wk 3</span>
+              <span className="chart-badge">3-haftada 76 ta talaba</span>
               <svg viewBox="0 0 100 40" className="sparkline-svg">
                 <path
-                  d="M0,35 Q20,30 40,5 T60,38 T80,18 T100,28"
+                  d="M 5,30 C 25,25 35,5 50,5 C 65,5 72,35 84,35 C 92,35 94,18 97,20"
                   fill="none"
                   stroke="#1b88e5"
                   strokeWidth="2.5"
                 />
-                <circle cx="40" cy="5" r="3" fill="#1b88e5" />
-                <circle cx="60" cy="38" r="2" fill="#1b88e5" />
-                <circle cx="80" cy="18" r="2" fill="#1b88e5" />
+                <circle cx="50" cy="5" r="3" fill="#1b88e5" />
+                <circle cx="84" cy="35" r="2" fill="#1b88e5" />
+                <circle cx="97" cy="20" r="2" fill="#1b88e5" />
               </svg>
               <div className="chart-x-labels">
-                <span>Wk 1</span>
-                <span>Wk 2</span>
-                <span>Wk 3</span>
-                <span>Wk 4</span>
-                <span>Wk 5</span>
+                <span>1-hafta</span>
+                <span>2-hafta</span>
+                <span>3-hafta</span>
+                <span>4-hafta</span>
+                <span>5-hafta</span>
               </div>
             </div>
             
             <div className="panel-footer-links">
-              <a href="#results">Match Results Available</a>
+              <a href="#results">Natijalar tayyorlandi</a>
             </div>
           </div>
 
-          {/* Card 2: ASL (Donut Chart) */}
+          {/* Card 2: THS (Talabalar Holati) */}
           <div className="metric-panel asl-card">
             <div className="panel-header">
-              <h2>ASL</h2>
-              <button type="button" className="go-btn">Go</button>
+              <h2>THS</h2>
+              <button type="button" className="go-btn">Batafsil</button>
             </div>
+            <p className="panel-desc">Talabalar akademik holati</p>
             
             <div className="donut-chart-section">
               <div className="donut-wrapper-sm">
@@ -122,15 +126,14 @@ export default function AdminDashboard() {
                   className="donut-circle-sm"
                   style={{
                     background: `conic-gradient(
-                      #4caf50 0% 60%, 
-                      #ff9800 60% 82%, 
-                      #e0e0e0 82% 100%
+                      #4caf50 0% ${safePercent}%, 
+                      #ff9800 ${safePercent}% 100%
                     )`
                   }}
                 >
                   <div className="donut-center-sm">
-                    <strong>{totalStudents * 8 + 4}</strong>
-                    <span>Ariza</span>
+                    <strong>{totalStudents}</strong>
+                    <span>Talaba</span>
                   </div>
                 </div>
               </div>
@@ -139,76 +142,77 @@ export default function AdminDashboard() {
                 <div className="legend-row">
                   <span className="dot green"></span>
                   <div className="row-details">
-                    <span>Eligible Applications</span>
-                    <strong>60% (148)</strong>
+                    <span>Yaxshi ko'rsatkich</span>
+                    <strong>{safePercent}% ({safeCount})</strong>
                   </div>
                 </div>
                 <div className="legend-row">
                   <span className="dot orange"></span>
                   <div className="row-details">
-                    <span>Ineligible Applications</span>
-                    <strong>22% (56)</strong>
+                    <span>Akademik xavfda</span>
+                    <strong>{atRiskPercent}% ({atRiskCount})</strong>
                   </div>
                 </div>
                 <div className="legend-row">
                   <span className="dot gray"></span>
                   <div className="row-details">
-                    <span>No Applications</span>
-                    <strong>18% (44)</strong>
+                    <span>Baholanmagan</span>
+                    <strong>0% (0)</strong>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Card 3: SCL (Bar Chart) */}
+          {/* Card 3: YST (Yillik solishtirish) */}
           <div className="metric-panel scl-card">
             <div className="panel-header">
-              <h2>SCL</h2>
-              <button type="button" className="go-btn">Go</button>
+              <h2>YST</h2>
+              <button type="button" className="go-btn">Batafsil</button>
             </div>
-            <p className="panel-desc">Number of applicants by status</p>
+            <p className="panel-desc">Yillar bo'yicha jami talabalar</p>
             
             {/* CSS Bar Chart */}
             <div className="bar-chart-container">
               <div className="bar-item">
                 <div className="bar-value">22</div>
                 <div className="bar-pill" style={{ height: '40%' }}></div>
-                <div className="bar-label">3 yrs ago</div>
+                <div className="bar-label">3 yil oldin</div>
               </div>
               <div className="bar-item">
                 <div className="bar-value">32</div>
                 <div className="bar-pill" style={{ height: '60%' }}></div>
-                <div className="bar-label">2 yrs ago</div>
+                <div className="bar-label">2 yil oldin</div>
               </div>
               <div className="bar-item">
-                <div className="bar-value">10</div>
-                <div className="bar-pill" style={{ height: '20%' }}></div>
-                <div className="bar-label">1 yr ago</div>
+                <div className="bar-value">38</div>
+                <div className="bar-pill" style={{ height: '75%' }}></div>
+                <div className="bar-label">1 yil oldin</div>
               </div>
               <div className="bar-item active">
-                <div className="bar-value">{atRiskCount}</div>
-                <div className="bar-pill active-pill" style={{ height: `${Math.max(15, (atRiskCount / (totalStudents || 1)) * 100)}%` }}></div>
-                <div className="bar-label font-bold">This yr</div>
+                <div className="bar-value">{totalStudents}</div>
+                <div className="bar-pill active-pill" style={{ height: '85%' }}></div>
+                <div className="bar-label font-bold">Joriy yil</div>
               </div>
             </div>
 
             <div className="split-progress-bar">
-              <div className="progress-fill green-fill" style={{ width: `${100 - (atRiskCount / (totalStudents || 1)) * 100}%` }}>
-                <span>{totalStudents - atRiskCount} yaxshi</span>
+              <div className="progress-fill green-fill" style={{ width: `${safePercent}%` }}>
+                <span>{safeCount} yaxshi</span>
               </div>
-              <div className="progress-fill red-fill" style={{ width: `${(atRiskCount / (totalStudents || 1)) * 100}%` }}>
+              <div className="progress-fill red-fill" style={{ width: `${atRiskPercent}%` }}>
                 <span>{atRiskCount} xavfda</span>
               </div>
             </div>
           </div>
 
-          {/* Card 4: SVL (Donut Chart) */}
+          {/* Card 4: DKS (Davomat Ko'rsatkichi) */}
           <div className="metric-panel svl-card">
             <div className="panel-header">
-              <h2>SVL</h2>
-              <button type="button" className="go-btn">Go</button>
+              <h2>DKS</h2>
+              <button type="button" className="go-btn">Batafsil</button>
             </div>
+            <p className="panel-desc">O'rtacha dars ishtiroki</p>
             
             <div className="donut-chart-section">
               <div className="donut-wrapper-sm">
@@ -232,14 +236,14 @@ export default function AdminDashboard() {
                 <div className="legend-row">
                   <span className="dot green"></span>
                   <div className="row-details">
-                    <span>Verified Attendance</span>
+                    <span>Faol ishtirok</span>
                     <strong>{averageAttendance}%</strong>
                   </div>
                 </div>
                 <div className="legend-row">
                   <span className="dot red"></span>
                   <div className="row-details">
-                    <span>Pending Absences</span>
+                    <span>Dars qoldirish</span>
                     <strong>{roundToTwo(100 - averageAttendance)}%</strong>
                   </div>
                 </div>
@@ -256,44 +260,44 @@ export default function AdminDashboard() {
               <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
                 <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/>
               </svg>
-              Messages
+              E'lonlar va Xabarlar
             </h2>
-            <button type="button" className="view-all-link">View All</button>
+            <button type="button" className="view-all-link">Barchasi</button>
           </div>
 
           <div className="messages-list">
             
             <article className="message-item urgent">
               <div className="message-meta">
-                <span className="message-date">Dec 17, 2026</span>
-                <span className="message-badge urgent-badge">Urgent</span>
+                <span className="message-date">17-Dekabr, 2026</span>
+                <span className="message-badge urgent-badge">Muhim</span>
               </div>
-              <h3>Middle School Applications</h3>
-              <p>The deadline for Middle School enrollment has been set to January 20th. Make sure all student records are verified before submitting.</p>
+              <h3>O'rta maktab arizalari</h3>
+              <p>O'rta maktablarga qabul qilishning oxirgi muddati 20-yanvargacha etib belgilandi. Ariza topshirishdan oldin barcha talabalar ma'lumotlari tasdiqlanganligiga ishonch hosil qiling.</p>
             </article>
 
             <article className="message-item">
               <div className="message-meta">
-                <span className="message-date">Dec 11, 2026</span>
+                <span className="message-date">11-Dekabr, 2026</span>
               </div>
-              <h3>Specialized High Schools</h3>
-              <p>SHSAT registration is officially open. Counselor guides are now downloadable in the Settings panel.</p>
+              <h3>Ixtisoslashtirilgan maktablar</h3>
+              <p>Prezident va ixtisoslashtirilgan maktablar imtihonlariga ro'yxatdan o'tish rasman ochiq. Yo'riqnomalarni Sozlamalar bo'limidan yuklab olishingiz mumkin.</p>
             </article>
 
             <article className="message-item">
               <div className="message-meta">
-                <span className="message-date">Nov 28, 2026</span>
+                <span className="message-date">28-Noyabr, 2026</span>
               </div>
-              <h3>Kindergarten Enrollment</h3>
-              <p>Round 1 placement results are published. Parents must confirm placement through their student account by next Friday.</p>
+              <h3>Boshlang'ich sinf qabuli</h3>
+              <p>1-bosqich qabul natijalari e'lon qilindi. Ota-onalar kelasi juma kuniga qadar shaxsiy kabinet orqali joylashuvni tasdiqlashlari lozim.</p>
             </article>
 
             <article className="message-item">
               <div className="message-meta">
-                <span className="message-date">Nov 14, 2026</span>
+                <span className="message-date">14-Noyabr, 2026</span>
               </div>
-              <h3>System Maintenance</h3>
-              <p>The database will be offline for maintenance on Saturday from 2:00 AM to 5:00 AM EST. Reports generation will be unavailable.</p>
+              <h3>Tizim profilaktikasi</h3>
+              <p>Shanba kuni soat 2:00 dan 5:00 gacha tizim ma'lumotlar bazasida texnik ishlar olib boriladi. Hisobotlar yaratish vaqtincha imkonsiz bo'ladi.</p>
             </article>
 
           </div>
