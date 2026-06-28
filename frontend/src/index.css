@@ -453,6 +453,41 @@ input, select {
   background: rgba(255, 255, 255, 0.1);
 }
 
+.filter-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(10, 49, 84, 0.15);
+  min-width: 180px;
+  z-index: 50;
+  display: grid;
+  padding: 0.25rem 0;
+}
+
+.dropdown-item {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s, color 0.15s;
+}
+
+.dropdown-item:hover {
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.dropdown-item.muted {
+  color: var(--muted);
+  cursor: default;
+}
+
+
 /* ── Hero Donut Chart Representation ──────────────────────────── */
 .hero-chart-panel {
   display: flex;
@@ -903,6 +938,19 @@ input, select {
   font-size: 0.75rem;
   font-weight: 600;
   border: 1px solid transparent;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.15s ease;
+}
+
+.legend-badge:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.legend-badge.active {
+  box-shadow: 0 0 0 2px var(--navy-dark);
+  transform: scale(1.04);
 }
 
 /* Reference color categories */
@@ -911,6 +959,7 @@ input, select {
 .choices-entered { background-color: #e1effe; color: #1e429f; border-color: #c3ddfd; }
 .new-asl { background-color: #e3f2fd; color: #0d47a1; border-color: #bbdefb; }
 .opted-out { background-color: #f3f4f6; color: #374151; border-color: #e5e7eb; }
+
 
 .btn-export {
   background: #ffffff;
@@ -942,10 +991,14 @@ input, select {
 .asl-table tbody tr.inactive-student-row { background-color: #fdfafb; }
 .asl-table tbody tr.no-choices-row { background-color: #fefdfa; }
 .asl-table tbody tr.choices-entered-row { background-color: #fafbfc; }
+.asl-table tbody tr.new-asl-row { background-color: #f3fafc; }
+.asl-table tbody tr.opted-out-row { background-color: #f9fafb; }
 
 .asl-table tbody tr.inactive-student-row:hover td { background-color: #fbeff3; }
 .asl-table tbody tr.no-choices-row:hover td { background-color: #fdf7e3; }
 .asl-table tbody tr.choices-entered-row:hover td { background-color: #f1f5f9; }
+.asl-table tbody tr.new-asl-row:hover td { background-color: #e4f5f9; }
+.asl-table tbody tr.opted-out-row:hover td { background-color: #f1f3f5; }
 
 .student-name-cell {
   display: flex;
@@ -965,6 +1018,9 @@ input, select {
 .inactive-student-row .status-marker { background-color: var(--danger); }
 .no-choices-row .status-marker { background-color: var(--warning); }
 .choices-entered-row .status-marker { background-color: var(--success); }
+.new-asl-row .status-marker { background-color: var(--accent-blue); }
+.opted-out-row .status-marker { background-color: var(--muted); }
+
 
 /* ── Standard CSS overrides & components ──────────────────────── */
 .card {
