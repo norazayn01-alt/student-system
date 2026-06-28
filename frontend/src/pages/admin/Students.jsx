@@ -313,7 +313,10 @@ export default function AdminStudents() {
                     <td><span className="badge badge-blue">{s.class_group}</span></td>
                     <td>
                       <span className={`badge ${getGradeLabelAndClass(s.average_grade).class}`}>
-                        {getGradeLabelAndClass(s.average_grade).label} ({s.average_grade}%)
+                        {getGradeLabelAndClass(s.average_grade).label}
+                      </span>
+                      <span className="muted" style={{ marginLeft: '0.4rem', fontSize: '0.8rem' }}>
+                        ({s.average_grade}%)
                       </span>
                     </td>
                     <td>{s.attendance_percentage}%</td>

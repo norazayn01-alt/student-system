@@ -28,11 +28,15 @@ export default function StudentGrades() {
       <Alert message={error} />
 
       <div className="card">
-        <div className="card-header-row">
+        <div className="card-header-row" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
           <h2>Mening baholarim</h2>
-          <span className={`badge ${avgBadge.class}`}>
-            O'rtacha: {avgBadge.label} ({averageGrade}%)
-          </span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.9rem', fontWeight: '600' }}>
+            <span className="muted">O'rtacha:</span>
+            <span className={`badge ${avgBadge.class}`}>
+              {avgBadge.label}
+            </span>
+            <span className="muted">({averageGrade}%)</span>
+          </div>
         </div>
 
         {!data?.grades?.length ? (
@@ -56,7 +60,10 @@ export default function StudentGrades() {
                       <td className="font-bold">{g.subject}</td>
                       <td style={{ textAlign: 'center' }}>
                         <span className={`badge ${gradeBadge.class}`}>
-                          {gradeBadge.label} ({g.grade}%)
+                          {gradeBadge.label}
+                        </span>
+                        <span className="muted" style={{ marginLeft: '0.4rem', fontSize: '0.8rem' }}>
+                          ({g.grade}%)
                         </span>
                       </td>
                     </tr>
