@@ -36,18 +36,12 @@ export default function Layout({ title, navItems }) {
           </button>
           
           <div className="puzzle-logo">
-            {/* Custom stylized red pomegranate (Anor) SVG icon */}
-            <svg viewBox="0 0 100 100" width="30" height="30">
-              <path 
-                d="M50,16 C46,8 54,8 50,16 C45,16 42,13 38,16 C34,19 36,26 38,29 C25,33 15,46 15,61 C15,81 30,96 50,96 C70,96 85,81 85,61 C85,46 75,33 62,29 C64,26 66,19 62,16 C58,13 55,16 50,16 Z" 
-                fill="#d32f2f"
-              />
-              <polygon points="46,16 50,7 54,16" fill="#b71c1c"/>
-              <polygon points="38,16 40,7 44,15" fill="#b71c1c"/>
-              <polygon points="56,15 60,7 62,16" fill="#b71c1c"/>
-              <circle cx="45" cy="50" r="4.5" fill="#ff8a80"/>
-              <circle cx="55" cy="50" r="4.5" fill="#ff8a80"/>
-              <circle cx="50" cy="57" r="4.5" fill="#ff5252"/>
+            {/* Colorful custom puzzle logo matching reference screenshots */}
+            <svg viewBox="0 0 100 100" width="28" height="28">
+              <path d="M45,20 C45,15 35,15 35,20 L35,35 L20,35 C15,35 15,45 20,45 L35,45 L35,65 C35,65 45,65 45,55 C45,45 55,45 55,55 C55,65 65,65 65,65 L65,45 L80,45 C85,45 85,35 80,35 L65,35 L65,20 C65,15 55,15 55,20 L55,35 L45,35 Z" fill="#4ba3e3"/>
+              <circle cx="50" cy="50" r="12" fill="#ffb300"/>
+              <rect x="25" y="60" width="20" height="20" rx="4" fill="#4caf50"/>
+              <polygon points="70,60 85,75 70,90" fill="#f44336"/>
             </svg>
           </div>
 

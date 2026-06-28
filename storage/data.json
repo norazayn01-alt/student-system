@@ -32,6 +32,11 @@
           "subject": "Programming",
           "grade": 95.0,
           "date": "2026-06-28"
+        },
+        {
+          "subject": "Programming",
+          "grade": 95.0,
+          "date": "2026-06-28"
         }
       ],
       "attendance": [
@@ -139,6 +144,11 @@
           "subject": "Full stack",
           "grade": 100.0,
           "date": "2026-01-15"
+        },
+        {
+          "subject": "Programming",
+          "grade": 85.0,
+          "date": "2026-06-28"
         }
       ],
       "attendance": [
@@ -297,6 +307,11 @@
           "subject": "Syber Security",
           "grade": 57.7,
           "date": "2026-06-17"
+        },
+        {
+          "subject": "Programming",
+          "grade": 70.0,
+          "date": "2026-06-28"
         }
       ],
       "attendance": [
@@ -1213,6 +1228,11 @@
           "subject": "Physics",
           "grade": 54.0,
           "date": "2026-06-20"
+        },
+        {
+          "subject": "Programming",
+          "grade": 55.0,
+          "date": "2026-06-28"
         }
       ],
       "attendance": [
@@ -3177,7 +3197,11 @@
     "[2026-06-28 13:08:32] admin: Hisobot yaratildi: hisobot_20260628_130832.txt",
     "[2026-06-28 13:17:06] admin: Tizimdan chiqdi",
     "[2026-06-28 13:17:17] teacher: Tizimga kirdi",
-    "[2026-06-28 13:20:15] teacher: Baho qo'shildi: 240421 - 95.0"
+    "[2026-06-28 13:20:15] teacher: Baho qo'shildi: 240421 - 95.0",
+    "[2026-06-28 13:22:11] teacher: Baho qo'shildi: STU9684 - 55.0",
+    "[2026-06-28 13:22:11] teacher: Baho qo'shildi: STU7531 - 70.0",
+    "[2026-06-28 13:22:11] teacher: Baho qo'shildi: 240421 - 95.0",
+    "[2026-06-28 13:22:11] teacher: Baho qo'shildi: 1234 - 85.0"
   ],
-  "last_updated": "2026-06-28 13:20:15"
+  "last_updated": "2026-06-28 13:22:11"
 }
