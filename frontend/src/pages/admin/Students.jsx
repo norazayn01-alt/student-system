@@ -75,7 +75,7 @@ export default function AdminStudents() {
   // Apply filters dynamically on the student list based on active tags
   const filteredStudents = students.filter(s => {
     // 1. Class Group Filter (logical OR if multiple but we enforce single selection)
-    const activeClasses = activeFilters.filter(f => f.startsWith('Guruh: ')).map(f => f.substring(8))
+    const activeClasses = activeFilters.filter(f => f.startsWith('Guruh: ')).map(f => f.substring('Guruh: '.length))
     if (activeClasses.length > 0) {
       if (!activeClasses.includes(s.class_group)) {
         return false
@@ -83,7 +83,7 @@ export default function AdminStudents() {
     }
     
     // 2. Status Filter (Yaxshi vs Xavfda)
-    const activeStatuses = activeFilters.filter(f => f.startsWith('Holat: ')).map(f => f.substring(7))
+    const activeStatuses = activeFilters.filter(f => f.startsWith('Holat: ')).map(f => f.substring('Holat: '.length))
     if (activeStatuses.length > 0) {
       const isAtRisk = s.is_at_risk
       const match = activeStatuses.some(st => {
