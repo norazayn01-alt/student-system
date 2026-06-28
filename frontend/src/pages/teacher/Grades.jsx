@@ -49,7 +49,8 @@ export default function TeacherGrades() {
   // Get style class for grade dropdown based on selection
   const getGradeSelectClass = (val) => {
     if (!val) return 'grade-select select-default'
-    if (val === 2 || val === 3) return 'grade-select select-pass'
+    if (val === 2) return 'grade-select select-fail'
+    if (val === 3) return 'grade-select select-pass'
     if (val === 4) return 'grade-select select-merit'
     if (val === 5) return 'grade-select select-distinction'
     return 'grade-select select-default'

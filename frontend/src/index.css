@@ -1538,6 +1538,12 @@ th {
   border-color: var(--border);
 }
 
+.grade-select.select-fail {
+  background: #e57373;
+  color: #ffffff;
+  border-color: #ef5350;
+}
+
 .grade-select.select-pass {
   background: #ffc107;
   color: #ffffff;
