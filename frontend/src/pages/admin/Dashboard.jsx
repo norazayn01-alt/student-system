@@ -3,29 +3,104 @@ import { api } from '../../api/client'
 import Alert from '../../components/Alert'
 
 export default function AdminDashboard() {
-  const [stats, setStats] = useState(null)
+  const [students, setStudents] = useState([])
   const [error, setError] = useState('')
+  
+  // Interactive filters state
+  const [activeFilters, setActiveFilters] = useState([
+    'Guruh: 9-A',
+    'Holat: Yaxshi'
+  ])
+  const [showAddFilterDropdown, setShowAddFilterDropdown] = useState(false)
 
   useEffect(() => {
     api
-      .getStatistics()
-      .then(setStats)
+      .getStudents()
+      .then(setStudents)
       .catch((err) => setError(err.message))
   }, [])
 
-  if (!stats && !error) return <div className="page-loading">Statistika yuklanmoqda...</div>
+  if (students.length === 0 && !error) return <div className="page-loading">Statistika yuklanmoqda...</div>
 
-  // Dynamically calculate statistics from the backend response
-  const totalStudents = stats?.total_students ?? 0
-  const averageAttendance = stats?.average_attendance ?? 0
-  const atRiskCount = stats?.at_risk_count ?? 0
+  // Remove filter tag
+  const removeFilter = (filterToRemove) => {
+    setActiveFilters(activeFilters.filter(f => f !== filterToRemove))
+  }
+
+  // Add filter tag (prevent mutually exclusive entries)
+  const addFilter = (filterToAdd) => {
+    let updated = [...activeFilters]
+    
+    if (filterToAdd.startsWith('Guruh: ')) {
+      updated = updated.filter(f => !f.startsWith('Guruh: '))
+    }
+    if (filterToAdd.startsWith('Holat: ')) {
+      updated = updated.filter(f => !f.startsWith('Holat: '))
+    }
+    
+    if (!updated.includes(filterToAdd)) {
+      updated.push(filterToAdd)
+    }
+    
+    setActiveFilters(updated)
+    setShowAddFilterDropdown(false)
+  }
+
+  // Filter students array based on active filters in the Hero banner
+  const filteredStudents = students.filter(s => {
+    // 1. Class Group Filter
+    const activeClasses = activeFilters.filter(f => f.startsWith('Guruh: ')).map(f => f.substring(8))
+    if (activeClasses.length > 0) {
+      if (!activeClasses.includes(s.class_group)) {
+        return false
+      }
+    }
+    
+    // 2. Status Filter
+    const activeStatuses = activeFilters.filter(f => f.startsWith('Holat: ')).map(f => f.substring(7))
+    if (activeStatuses.length > 0) {
+      const isAtRisk = s.is_at_risk
+      const match = activeStatuses.some(st => {
+        if (st === 'Yaxshi' && !isAtRisk) return true
+        if (st === 'Xavfda' && isAtRisk) return true
+        return false
+      })
+      if (!match) {
+        return false
+      }
+    }
+    
+    // 3. Low Attendance Filter
+    if (activeFilters.includes('Past Davomat (<70%)')) {
+      if (s.attendance_percentage >= 70) {
+        return false
+      }
+    }
+    
+    return true
+  })
+
+  // Dynamic calculations based on the filtered student list
+  const totalStudents = filteredStudents.length
+  const atRiskCount = filteredStudents.filter(s => s.is_at_risk).length
   const safeCount = totalStudents - atRiskCount
   
   const atRiskPercent = totalStudents ? Math.round((atRiskCount / totalStudents) * 100) : 0
   const safePercent = 100 - atRiskPercent
 
-  // Weekly data for PCL line chart (smooth sine wave)
-  const weeklyData = [12, 35, 76, 42, 58] 
+  // Calculate average attendance for the filtered students list
+  const totalAttendanceSum = filteredStudents.reduce((sum, s) => sum + s.attendance_percentage, 0)
+  const averageAttendance = totalStudents ? roundToTwo(totalAttendanceSum / totalStudents) : 0
+
+  const allFilterOptions = [
+    'Guruh: 9-A',
+    'Guruh: 10-B',
+    'Guruh: 11-C',
+    'Holat: Yaxshi',
+    'Holat: Xavfda',
+    'Past Davomat (<70%)'
+  ]
+  const availableFilters = allFilterOptions.filter(f => !activeFilters.includes(f))
 
   return (
     <div className="dashboard-container">
@@ -37,11 +112,34 @@ export default function AdminDashboard() {
           <h1>Anor Maktabi Monitoring Paneli</h1>
           <p className="hero-subtitle">Toshkent shahridagi Anor xususiy maktabi — Boshqaruv Tizimi</p>
           
-          <div className="hero-filters">
-            <span className="filter-tag">Toshkent <span className="close-x">×</span></span>
-            <span className="filter-tag">9-A guruh <span className="close-x">×</span></span>
-            <span className="filter-tag">Faol <span className="close-x">×</span></span>
-            <button type="button" className="btn-add-filter">+ Add Filter</button>
+          <div className="hero-filters" style={{ position: 'relative' }}>
+            {activeFilters.map(f => (
+              <span key={f} className="filter-tag">
+                {f} <span className="close-x" onClick={() => removeFilter(f)}>×</span>
+              </span>
+            ))}
+            
+            <button 
+              type="button" 
+              className="btn-add-filter"
+              onClick={() => setShowAddFilterDropdown(!showAddFilterDropdown)}
+            >
+              + Add Filter
+            </button>
+
+            {showAddFilterDropdown && (
+              <div className="filter-dropdown-menu">
+                {availableFilters.length === 0 ? (
+                  <div className="dropdown-item muted">No filters left</div>
+                ) : (
+                  availableFilters.map(f => (
+                    <div key={f} className="dropdown-item" onClick={() => addFilter(f)}>
+                      {f}
+                    </div>
+                  ))
+                )}
+              </div>
+            )}
           </div>
         </div>
         
@@ -191,7 +289,7 @@ export default function AdminDashboard() {
               </div>
               <div className="bar-item active">
                 <div className="bar-value">{totalStudents}</div>
-                <div className="bar-pill active-pill" style={{ height: '85%' }}></div>
+                <div className="bar-pill active-pill" style={{ height: `${Math.min(100, Math.max(15, (totalStudents / 50) * 100))}%` }}></div>
                 <div className="bar-label font-bold">Joriy yil</div>
               </div>
             </div>
