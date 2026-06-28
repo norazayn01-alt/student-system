@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
@@ -10,6 +11,7 @@ const ROLE_LABELS = {
 export default function Layout({ title, navItems }) {
   const { user, logout } = useAuth()
   const navigate = useNavigate()
+  const [isSidebarOpen, setIsSidebarOpen] = useState(true)
 
   const handleLogout = async () => {
     await logout()
@@ -21,7 +23,12 @@ export default function Layout({ title, navItems }) {
       {/* ── Top Header Bar ───────────────────────────────────────────── */}
       <header className="app-header">
         <div className="header-left">
-          <button type="button" className="hamburger-btn" aria-label="Menu">
+          <button 
+            type="button" 
+            className="hamburger-btn" 
+            aria-label="Menu"
+            onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+          >
             <svg viewBox="0 0 24 24" width="20" height="20">
               <path fill="currentColor" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
             </svg>
@@ -80,7 +87,7 @@ export default function Layout({ title, navItems }) {
       </header>
 
       {/* ── Main Container (Sidebar + Content) ───────────────────────── */}
-      <div className="shell-body">
+      <div className={`shell-body ${isSidebarOpen ? '' : 'sidebar-collapsed'}`}>
         <aside className="app-sidebar">
           <nav className="sidebar-links">
             {navItems.map((item) => (

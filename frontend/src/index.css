@@ -299,6 +299,11 @@ input, select {
   display: grid;
   grid-template-columns: 240px 1fr;
   flex: 1;
+  transition: grid-template-columns 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.shell-body.sidebar-collapsed {
+  grid-template-columns: 0px 1fr;
 }
 
 .app-sidebar {
@@ -307,6 +312,16 @@ input, select {
   display: flex;
   flex-direction: column;
   padding: 1.25rem 1rem;
+  transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1), padding 0.25s ease, border-color 0.25s ease;
+  width: 240px;
+  box-sizing: border-box;
+}
+
+.shell-body.sidebar-collapsed .app-sidebar {
+  width: 0;
+  padding: 1.25rem 0;
+  border-right-color: transparent;
+  overflow: hidden;
 }
 
 .sidebar-links {

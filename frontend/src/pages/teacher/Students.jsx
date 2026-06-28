@@ -6,12 +6,10 @@ export default function TeacherStudents() {
   const [students, setStudents] = useState([])
   const [error, setError] = useState('')
   
-  // Interactive filters state
+  // Interactive filters state (relevant database attributes)
   const [activeFilters, setActiveFilters] = useState([
-    'Brooklyn',
-    'Grade 8',
-    'Has Application Choices',
-    'No Zoned School'
+    'Guruh: 9-A',
+    'Holat: Yaxshi'
   ])
   const [showAddFilterDropdown, setShowAddFilterDropdown] = useState(false)
   
@@ -30,11 +28,24 @@ export default function TeacherStudents() {
     setActiveFilters(activeFilters.filter(f => f !== filterToRemove))
   }
 
-  // Add a filter tag
+  // Add a filter tag (with logic to prevent mutually exclusive selections)
   const addFilter = (filterToAdd) => {
-    if (!activeFilters.includes(filterToAdd)) {
-      setActiveFilters([...activeFilters, filterToAdd])
+    let updated = [...activeFilters]
+    
+    // Allow only one class filter at a time
+    if (filterToAdd.startsWith('Guruh: ')) {
+      updated = updated.filter(f => !f.startsWith('Guruh: '))
     }
+    // Allow only one status filter at a time
+    if (filterToAdd.startsWith('Holat: ')) {
+      updated = updated.filter(f => !f.startsWith('Holat: '))
+    }
+    
+    if (!updated.includes(filterToAdd)) {
+      updated.push(filterToAdd)
+    }
+    
+    setActiveFilters(updated)
     setShowAddFilterDropdown(false)
   }
 
@@ -61,33 +72,37 @@ export default function TeacherStudents() {
     return 'choices-entered'
   }
 
-  // Apply filters dynamically on the student list
+  // Apply filters dynamically on the student list based on active tags
   const filteredStudents = students.filter(s => {
-    if (activeFilters.includes('Brooklyn')) {
-      // Simulate Brooklyn location using last character of ID
-      const lastChar = s.student_id.charAt(s.student_id.length - 1)
-      if (lastChar && isNaN(parseInt(lastChar)) ? s.full_name.length % 2 === 0 : parseInt(lastChar) % 2 === 0) {
+    // 1. Class Group Filter
+    const activeClasses = activeFilters.filter(f => f.startsWith('Guruh: ')).map(f => f.substring(8))
+    if (activeClasses.length > 0) {
+      if (!activeClasses.includes(s.class_group)) {
         return false
       }
     }
-    if (activeFilters.includes('Grade 8')) {
-      // Simulate Grade 8 using average grade criteria
-      if (s.average_grade < 70) {
+    
+    // 2. Status Filter
+    const activeStatuses = activeFilters.filter(f => f.startsWith('Holat: ')).map(f => f.substring(7))
+    if (activeStatuses.length > 0) {
+      const isAtRisk = s.is_at_risk
+      const match = activeStatuses.some(st => {
+        if (st === 'Yaxshi' && !isAtRisk) return true
+        if (st === 'Xavfda' && isAtRisk) return true
+        return false
+      })
+      if (!match) {
         return false
       }
     }
-    if (activeFilters.includes('Has Application Choices')) {
-      // Filter students who have at least one grade entry
-      if (!s.grades || s.grades.length === 0) {
+    
+    // 3. Low Attendance Filter
+    if (activeFilters.includes('Past Davomat (<70%)')) {
+      if (s.attendance_percentage >= 70) {
         return false
       }
     }
-    if (activeFilters.includes('No Zoned School')) {
-      // Filter based on attendance criteria
-      if (s.attendance_percentage === 100) {
-        return false
-      }
-    }
+    
     return true
   }).filter(s => {
     // Apply quick legend category filter
@@ -97,10 +112,11 @@ export default function TeacherStudents() {
 
   // Export filtered students to CSV (compatible with Excel)
   const handleExport = () => {
-    const headers = ["Talaba ismi", "Talaba ID", "O'rtacha baho", "Davomat foizi", "Akademik holat"]
+    const headers = ["Talaba ismi", "Talaba ID", "Sinf", "O'rtacha baho", "Davomat foizi", "Akademik holat"]
     const rows = filteredStudents.map(s => [
       `"${s.full_name.replace(/"/g, '""')}"`,
       `"${s.student_id}"`,
+      `"${s.class_group}"`,
       s.average_grade,
       `"${s.attendance_percentage}%"`,
       s.is_at_risk ? '"Xavfda"' : '"Yaxshi"'
@@ -118,7 +134,14 @@ export default function TeacherStudents() {
     document.body.removeChild(link)
   }
 
-  const allFilterOptions = ['Brooklyn', 'Grade 8', 'Has Application Choices', 'No Zoned School']
+  const allFilterOptions = [
+    'Guruh: 9-A',
+    'Guruh: 10-B',
+    'Guruh: 11-C',
+    'Holat: Yaxshi',
+    'Holat: Xavfda',
+    'Past Davomat (<70%)'
+  ]
   const availableFilters = allFilterOptions.filter(f => !activeFilters.includes(f))
 
   const totalCount = filteredStudents.length
@@ -252,6 +275,7 @@ export default function TeacherStudents() {
             <tr>
               <th>Talaba ismi</th>
               <th>Talaba ID</th>
+              <th>Sinf</th>
               <th>O'rtacha baho</th>
               <th>Davomat foizi</th>
               <th>Akademik holat</th>
@@ -260,7 +284,7 @@ export default function TeacherStudents() {
           <tbody>
             {filteredStudents.length === 0 ? (
               <tr>
-                <td colSpan="5" className="muted" style={{ textAlign: 'center', padding: '2rem' }}>
+                <td colSpan="6" className="muted" style={{ textAlign: 'center', padding: '2rem' }}>
                   Filtrga mos keladigan talabalar topilmadi. {selectedCategory && <span className="btn-link" style={{ color: 'var(--primary)', cursor: 'pointer', textDecoration: 'underline', marginLeft: '0.5rem' }} onClick={() => setSelectedCategory(null)}>Kategoriyani tozalash</span>}
                 </td>
               </tr>
@@ -276,6 +300,7 @@ export default function TeacherStudents() {
                       {s.full_name}
                     </td>
                     <td>{s.student_id}</td>
+                    <td><span className="badge badge-blue">{s.class_group}</span></td>
                     <td className="font-bold">{s.average_grade}</td>
                     <td>{s.attendance_percentage}%</td>
                     <td>
