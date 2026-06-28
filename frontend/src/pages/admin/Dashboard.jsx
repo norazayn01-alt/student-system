@@ -29,13 +29,13 @@ export default function AdminDashboard() {
       {/* ── Dark Blue Hero Banner ────────────────────────────────────── */}
       <div className="dashboard-hero">
         <div className="hero-content">
-          <h1>Online Application Dashboard</h1>
-          <p className="hero-subtitle">Brooklyn High School of the Arts — Boshqaruv Tizimi</p>
+          <h1>Anor Maktabi Monitoring Paneli</h1>
+          <p className="hero-subtitle">Toshkent shahridagi Anor xususiy maktabi — Boshqaruv Tizimi</p>
           
           <div className="hero-filters">
-            <span className="filter-tag">Brooklyn <span className="close-x">×</span></span>
-            <span className="filter-tag">Grade 8 <span className="close-x">×</span></span>
-            <span className="filter-tag">Has Choices <span className="close-x">×</span></span>
+            <span className="filter-tag">Toshkent <span className="close-x">×</span></span>
+            <span className="filter-tag">9-A guruh <span className="close-x">×</span></span>
+            <span className="filter-tag">Faol <span className="close-x">×</span></span>
             <button type="button" className="btn-add-filter">+ Add Filter</button>
           </div>
         </div>

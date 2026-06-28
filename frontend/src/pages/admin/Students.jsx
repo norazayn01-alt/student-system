@@ -155,8 +155,8 @@ export default function AdminStudents() {
       {/* ── Dark Blue Hero Banner ────────────────────────────────────── */}
       <div className="dashboard-hero">
         <div className="hero-content">
-          <h1>Application Submission List (ASL)</h1>
-          <p className="hero-subtitle">Brooklyn High School of the Arts — JS8686</p>
+          <h1>Talabalar Ro'yxati (ASL)</h1>
+          <p className="hero-subtitle">Toshkent shahridagi Anor xususiy maktabi</p>
           
           <div className="hero-filters" style={{ position: 'relative' }}>
             {activeFilters.map(f => (
