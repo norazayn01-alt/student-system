@@ -69,6 +69,22 @@
         {
           "date": "2026-06-28",
           "status": "keldi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
         }
       ]
     },
@@ -131,6 +147,2920 @@
         },
         {
           "date": "2026-06-28",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "sanjar_627": {
+      "user_id": "user_7",
+      "username": "sanjar_627",
+      "password": "sha256$0b8e9951699442398fd7a1a4b85b4950$f36673f2bd2aa8e53b3a4c0a059e9c982515e22da264e048f4f065d3cad274a9",
+      "full_name": "Sanjar Eshonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU3061",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Syber Security",
+          "grade": 68.7,
+          "date": "2026-06-16"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 75.2,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 68.4,
+          "date": "2026-06-12"
+        },
+        {
+          "subject": "Programming",
+          "grade": 89.9,
+          "date": "2026-06-18"
+        },
+        {
+          "subject": "Programming",
+          "grade": 59.7,
+          "date": "2026-06-24"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        }
+      ]
+    },
+    "diyor_330": {
+      "user_id": "user_8",
+      "username": "diyor_330",
+      "password": "sha256$40fad8f9f87b951aa54f29ca3b077078$a27229007839ec98898a15cd91a5e7da31fd00f010eed4d094448324b60a5b97",
+      "full_name": "Diyor Abdullayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7531",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 67.3,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Physics",
+          "grade": 72.3,
+          "date": "2026-06-25"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 71.7,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 67.5,
+          "date": "2026-06-07"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 57.7,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sevara_931": {
+      "user_id": "user_9",
+      "username": "sevara_931",
+      "password": "sha256$592b96d00fe17fed3cdb6d1d627686e3$5433fda45e3287aa484f8e6724ac36c632ac8eb3e3ffaac0932bff59771f1c78",
+      "full_name": "Sevara Karimova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6308",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 93.0,
+          "date": "2026-06-19"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 63.6,
+          "date": "2026-06-12"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 59.6,
+          "date": "2026-06-01"
+        },
+        {
+          "subject": "Physics",
+          "grade": 96.2,
+          "date": "2026-06-18"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 51.6,
+          "date": "2026-06-21"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        }
+      ]
+    },
+    "farruh_626": {
+      "user_id": "user_10",
+      "username": "farruh_626",
+      "password": "sha256$9e385347e437019469bfaf893202f4f5$f47dffbfe16bd4678850236149514b7096166dc1fe3796911916a3838754312c",
+      "full_name": "Farruh Rahimov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU4702",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 79.7,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "Programming",
+          "grade": 52.5,
+          "date": "2026-06-26"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 60.9,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "English",
+          "grade": 97.6,
+          "date": "2026-06-21"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "sababli"
+        }
+      ]
+    },
+    "jasur_411": {
+      "user_id": "user_11",
+      "username": "jasur_411",
+      "password": "sha256$41cc75b630442da31cdba07b06d897b5$b0f4ebb83b3e9c7385b1ad58d33d66cb6e9ba92acd21f63b71fa1926f232cfc6",
+      "full_name": "Jasur Umarov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU5666",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 68.1,
+          "date": "2026-06-09"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 99.2,
+          "date": "2026-06-14"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        }
+      ]
+    },
+    "nigora_896": {
+      "user_id": "user_12",
+      "username": "nigora_896",
+      "password": "sha256$caf8836d68a88e312ab364b4920d1235$c5d1766f26e369aaf6e68fbf8980946d0cc7760ec4da740d29160aa00e939cdc",
+      "full_name": "Nigora Ahrorova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6401",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 98.3,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Programming",
+          "grade": 54.5,
+          "date": "2026-06-07"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 96.3,
+          "date": "2026-06-25"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 76.8,
+          "date": "2026-06-02"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 55.4,
+          "date": "2026-06-19"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        }
+      ]
+    },
+    "guli_178": {
+      "user_id": "user_13",
+      "username": "guli_178",
+      "password": "sha256$28519b402186a7aa6410ae94e5bd2923$1fe72190df62fb95d7c29227fe43c2d6ad8cdd7c2696ea8865cbef49985f738a",
+      "full_name": "Guli Aliyeva",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU9972",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 78.2,
+          "date": "2026-06-07"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 80.0,
+          "date": "2026-06-16"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 97.0,
+          "date": "2026-06-17"
+        },
+        {
+          "subject": "English",
+          "grade": 89.2,
+          "date": "2026-06-23"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        }
+      ]
+    },
+    "shaxnoza_539": {
+      "user_id": "user_14",
+      "username": "shaxnoza_539",
+      "password": "sha256$6fbc86e6ec34e72556b5f3d77e06f6fe$29a26c2b0ab3a0d32388aa09e14b701db1068a008933de39b6be1e3a225aaa07",
+      "full_name": "Shaxnoza Ahrorova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU3677",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 67.7,
+          "date": "2026-06-02"
+        },
+        {
+          "subject": "Programming",
+          "grade": 67.8,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 72.0,
+          "date": "2026-06-03"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 75.7,
+          "date": "2026-06-19"
+        },
+        {
+          "subject": "Programming",
+          "grade": 94.1,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        }
+      ]
+    },
+    "dilshod_413": {
+      "user_id": "user_15",
+      "username": "dilshod_413",
+      "password": "sha256$d7da98ac1273c432d7f2bc13a0fb5b85$625889b09f7d83abb4d0a25fd9f1f570df4a2d20855744d231e8d5fa6fbc17eb",
+      "full_name": "Dilshod Sadullayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7597",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 55.7,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 71.9,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 70.6,
+          "date": "2026-06-05"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 61.6,
+          "date": "2026-06-18"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 51.6,
+          "date": "2026-06-14"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        }
+      ]
+    },
+    "anvar_502": {
+      "user_id": "user_16",
+      "username": "anvar_502",
+      "password": "sha256$9bc8bc7c0413c79167f7e6a969c453a8$68df2d1bd81f8c2900b229c243d6fb1f91abc66d6b726e8f0ba4d7e8963bc297",
+      "full_name": "Anvar Eshonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6879",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 51.9,
+          "date": "2026-06-02"
+        },
+        {
+          "subject": "Programming",
+          "grade": 93.2,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "Physics",
+          "grade": 56.3,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Physics",
+          "grade": 77.0,
+          "date": "2026-06-07"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 85.4,
+          "date": "2026-06-18"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sanjar_847": {
+      "user_id": "user_17",
+      "username": "sanjar_847",
+      "password": "sha256$62c8b0ecabb31bdc2a520027bab07e03$c1b87fc8ec68e4ba60344fda69774f3db476c957fd5033d7978bae8cba93b6c3",
+      "full_name": "Sanjar Usmonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU5549",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 91.6,
+          "date": "2026-06-24"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 97.2,
+          "date": "2026-06-23"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sanjar_693": {
+      "user_id": "user_18",
+      "username": "sanjar_693",
+      "password": "sha256$c37e074f3dae8e19eaaba36ba5c87b2b$ed9f89d89128ce24f610b6019f95def41dc89b9d301a9b996ef177641fd06649",
+      "full_name": "Sanjar Rahimov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU2124",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 90.0,
+          "date": "2026-06-03"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 93.9,
+          "date": "2026-06-13"
+        },
+        {
+          "subject": "Physics",
+          "grade": 81.4,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-14",
+          "status": "keldi"
+        }
+      ]
+    },
+    "lola_692": {
+      "user_id": "user_19",
+      "username": "lola_692",
+      "password": "sha256$ac90a1baf8deaba2d1ef53238e63c3cb$54b8210a32526bd6c90e4e3c71cec5ffc2cd1096225a60121d5893ee4158643e",
+      "full_name": "Lola Ismoilova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU9577",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 88.3,
+          "date": "2026-06-07"
+        },
+        {
+          "subject": "Physics",
+          "grade": 92.4,
+          "date": "2026-05-29"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 80.7,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sanjar_424": {
+      "user_id": "user_20",
+      "username": "sanjar_424",
+      "password": "sha256$a0da3b64f7803882030455012c071942$2fa86e0b737a8f8f9000375638ccb6a114d206fa114fa63c2386599ab7c1ce7e",
+      "full_name": "Sanjar Karimov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7133",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Mathematics",
+          "grade": 88.5,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 92.3,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "Physics",
+          "grade": 93.6,
+          "date": "2026-06-26"
+        },
+        {
+          "subject": "Programming",
+          "grade": 64.4,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Programming",
+          "grade": 90.1,
+          "date": "2026-06-24"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        }
+      ]
+    },
+    "nodira_645": {
+      "user_id": "user_21",
+      "username": "nodira_645",
+      "password": "sha256$63263fec46878f44532eca28cdbb4f0b$d62acf98cecba0c229a3fb43a6a97a3ff2d55e3a19504f894f66095d9d2bbd82",
+      "full_name": "Nodira Akramova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU9684",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 54.3,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "Physics",
+          "grade": 54.0,
+          "date": "2026-06-20"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        }
+      ]
+    },
+    "durdona_405": {
+      "user_id": "user_22",
+      "username": "durdona_405",
+      "password": "sha256$ed2bcbe2ccbc2532dbdf670f0c159eff$2edfea0125b7bc7c07b813ac043b9bf2d3034b3303162ac7ac0ba965fe5170ff",
+      "full_name": "Durdona Tursunova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU5484",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 52.6,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Physics",
+          "grade": 93.2,
+          "date": "2026-06-27"
+        },
+        {
+          "subject": "Physics",
+          "grade": 63.0,
+          "date": "2026-06-01"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 58.1,
+          "date": "2026-06-14"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        }
+      ]
+    },
+    "rayhon_653": {
+      "user_id": "user_23",
+      "username": "rayhon_653",
+      "password": "sha256$933ebcc99ada01958198af09f19070a2$a14f001f0ecc04451cd5a5bbfc830cc952177d40526e6ac0e9dbd98778d93b0b",
+      "full_name": "Rayhon Tursunova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU9813",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 98.1,
+          "date": "2026-05-29"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 54.5,
+          "date": "2026-06-09"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 80.9,
+          "date": "2026-05-31"
+        },
+        {
+          "subject": "Physics",
+          "grade": 84.5,
+          "date": "2026-06-27"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 79.2,
+          "date": "2026-06-22"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-14",
+          "status": "sababli"
+        }
+      ]
+    },
+    "javohir_502": {
+      "user_id": "user_24",
+      "username": "javohir_502",
+      "password": "sha256$e133de5938478c14df0322f446a4c93a$cbea08c8d6d877ef4ff8ee286cf77c17cf647c3f723f13868ffdfe04c8bce981",
+      "full_name": "Javohir Usmonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU1237",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 90.9,
+          "date": "2026-06-14"
+        },
+        {
+          "subject": "Physics",
+          "grade": 70.9,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "English",
+          "grade": 77.7,
+          "date": "2026-06-16"
+        },
+        {
+          "subject": "English",
+          "grade": 96.6,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 92.7,
+          "date": "2026-06-12"
+        },
+        {
+          "subject": "English",
+          "grade": 74.9,
+          "date": "2026-06-24"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sardor_697": {
+      "user_id": "user_25",
+      "username": "sardor_697",
+      "password": "sha256$0a8af90910d2a4ce7adadbd6b2308abd$bc0f9dc047af674f9d1481e97c98f0b59c14d48d8709dc80c68e7a9d8064c9e7",
+      "full_name": "Sardor Mirzayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU2935",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Syber Security",
+          "grade": 76.5,
+          "date": "2026-06-08"
+        },
+        {
+          "subject": "Programming",
+          "grade": 86.5,
+          "date": "2026-06-15"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 54.5,
+          "date": "2026-06-08"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 99.7,
+          "date": "2026-06-24"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 60.8,
+          "date": "2026-06-26"
+        },
+        {
+          "subject": "Physics",
+          "grade": 63.2,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-14",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "sardor_187": {
+      "user_id": "user_26",
+      "username": "sardor_187",
+      "password": "sha256$b49e9ce06adc2a48a625fb7ddaa13212$e83df76b8f566c86b9f20a36ae610117b4da535d956905a566eb3afc10bd9c0f",
+      "full_name": "Sardor Alimov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6051",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 58.3,
+          "date": "2026-05-31"
+        },
+        {
+          "subject": "English",
+          "grade": 89.0,
+          "date": "2026-06-27"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "dilshod_568": {
+      "user_id": "user_27",
+      "username": "dilshod_568",
+      "password": "sha256$986de8d2f503853ef68309414e191334$8f806f32c3250a24d196ad0c0445c7a36442706e7a64912d9e1641dccb903774",
+      "full_name": "Dilshod Usmonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU5752",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 64.2,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 92.7,
+          "date": "2026-06-01"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 84.3,
+          "date": "2026-06-18"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-14",
+          "status": "keldi"
+        }
+      ]
+    },
+    "shohruh_116": {
+      "user_id": "user_28",
+      "username": "shohruh_116",
+      "password": "sha256$9e7d4e806f79f9bd6b90fcaff97b0599$7b617c61f870c52b0e3d85289ee1959fad12903f61d803e14e8e8dda538520cd",
+      "full_name": "Shohruh Umarov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7346",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 61.7,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "English",
+          "grade": 54.3,
+          "date": "2026-06-27"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 59.1,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 79.4,
+          "date": "2026-06-16"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 58.7,
+          "date": "2026-06-05"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 72.6,
+          "date": "2026-06-23"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        }
+      ]
+    },
+    "shohruh_973": {
+      "user_id": "user_29",
+      "username": "shohruh_973",
+      "password": "sha256$1a934cb77fe2168170430486c149c8f1$080ff4f7a9a38589416224a11937c97735bb436d91d4c1d958b287b9beae00f8",
+      "full_name": "Shohruh Solihor",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU3305",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 81.3,
+          "date": "2026-06-03"
+        },
+        {
+          "subject": "Programming",
+          "grade": 52.7,
+          "date": "2026-06-19"
+        },
+        {
+          "subject": "English",
+          "grade": 52.5,
+          "date": "2026-06-10"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        }
+      ]
+    },
+    "guli_441": {
+      "user_id": "user_30",
+      "username": "guli_441",
+      "password": "sha256$eedc187961a97b34483d8a0cf44b9161$d09e60772a9bce2478df2da35727f8b65d777c656b73cc74fb970c37938ab5a7",
+      "full_name": "Guli Ahrorova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU4486",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 91.2,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 78.3,
+          "date": "2026-06-27"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "rayhon_793": {
+      "user_id": "user_31",
+      "username": "rayhon_793",
+      "password": "sha256$c102e6c877eead6539c9a7d9705d5790$2960e7d84daab609ff0e1e76b441c55b8d2acf39a1b736cbdb900a13026076b6",
+      "full_name": "Rayhon Dadajonova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU4200",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Syber Security",
+          "grade": 54.4,
+          "date": "2026-06-20"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 66.7,
+          "date": "2026-06-08"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 66.3,
+          "date": "2026-06-01"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 60.6,
+          "date": "2026-06-17"
+        },
+        {
+          "subject": "English",
+          "grade": 80.8,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 52.4,
+          "date": "2026-06-10"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        }
+      ]
+    },
+    "feruza_215": {
+      "user_id": "user_32",
+      "username": "feruza_215",
+      "password": "sha256$97ca5d9e560129acf0bca7e9ac5da715$ea53d3d5b39ced4fa7ffebe29c88fe9ce9ba4a3aa5995cff3d5a601cdad2eb11",
+      "full_name": "Feruza Hasanova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU4445",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 60.3,
+          "date": "2026-06-20"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 95.9,
+          "date": "2026-06-13"
+        },
+        {
+          "subject": "Programming",
+          "grade": 89.0,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Programming",
+          "grade": 69.8,
+          "date": "2026-06-13"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 83.6,
+          "date": "2026-06-16"
+        },
+        {
+          "subject": "Physics",
+          "grade": 63.5,
+          "date": "2026-06-13"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        }
+      ]
+    },
+    "bobur_296": {
+      "user_id": "user_33",
+      "username": "bobur_296",
+      "password": "sha256$e409a4e065ed78b985e1a10813427f6e$b595152b3076df3c12329a0675e0a52803b5991d381ce5bdfc5efff7e5e02d5f",
+      "full_name": "Bobur Umarov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU2515",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 97.0,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Physics",
+          "grade": 86.9,
+          "date": "2026-06-13"
+        },
+        {
+          "subject": "English",
+          "grade": 74.9,
+          "date": "2026-06-11"
+        },
+        {
+          "subject": "Programming",
+          "grade": 75.8,
+          "date": "2026-06-22"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        }
+      ]
+    },
+    "suhrob_719": {
+      "user_id": "user_34",
+      "username": "suhrob_719",
+      "password": "sha256$1985a9ea6da1a9961680e17af9f5786c$33dcc60f351da7acda296a44de400ad2bc353383e5bb5d1c091381dc9e5e2f5b",
+      "full_name": "Suhrob Sadullayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7675",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 56.5,
+          "date": "2026-06-27"
+        },
+        {
+          "subject": "Physics",
+          "grade": 71.5,
+          "date": "2026-06-18"
+        },
+        {
+          "subject": "Programming",
+          "grade": 66.1,
+          "date": "2026-06-03"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "nigora_805": {
+      "user_id": "user_35",
+      "username": "nigora_805",
+      "password": "sha256$99d7d1d70369cffc706a3e26aafba1aa$952df786ab8179c4bb1aebf25abd0ff74482950d3186a3df4218d8f9ffccd3db",
+      "full_name": "Nigora Aliyeva",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6483",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 76.7,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 99.4,
+          "date": "2026-06-05"
+        },
+        {
+          "subject": "Programming",
+          "grade": 67.2,
+          "date": "2026-06-17"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 78.3,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "Physics",
+          "grade": 82.7,
+          "date": "2026-06-11"
+        },
+        {
+          "subject": "Physics",
+          "grade": 80.1,
+          "date": "2026-06-04"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "sababli"
+        }
+      ]
+    },
+    "diyor_632": {
+      "user_id": "user_36",
+      "username": "diyor_632",
+      "password": "sha256$059662ddfd316af5d584189d0693ed29$c7d3bc2ab4b3c3f419c1a946586be46b955e645cc64bcae8dbe12f646d6e1727",
+      "full_name": "Diyor Umarov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6316",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Syber Security",
+          "grade": 58.0,
+          "date": "2026-06-05"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 70.7,
+          "date": "2026-06-09"
+        },
+        {
+          "subject": "Programming",
+          "grade": 79.1,
+          "date": "2026-06-19"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 56.9,
+          "date": "2026-06-08"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sardor_680": {
+      "user_id": "user_37",
+      "username": "sardor_680",
+      "password": "sha256$c811e3657989b782ba262303006c01d9$f6a00f001435d97f4426c3033bfaf54dade3c56a44eb635e5ac8f12bb35f90d4",
+      "full_name": "Sardor Usmonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU3264",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 50.1,
+          "date": "2026-06-03"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 53.0,
+          "date": "2026-06-26"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 84.7,
+          "date": "2026-06-17"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        }
+      ]
+    },
+    "anvar_292": {
+      "user_id": "user_38",
+      "username": "anvar_292",
+      "password": "sha256$6b7eb4f1ea85019363347742f3b3ff7b$34f78b6f4b54f6f8063e481428977c9856ac7d2905a0692083436e679d6d031a",
+      "full_name": "Anvar Yuldashev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU9376",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Mathematics",
+          "grade": 95.3,
+          "date": "2026-06-20"
+        },
+        {
+          "subject": "Physics",
+          "grade": 89.0,
+          "date": "2026-06-22"
+        },
+        {
+          "subject": "English",
+          "grade": 72.0,
+          "date": "2026-06-23"
+        },
+        {
+          "subject": "English",
+          "grade": 73.0,
+          "date": "2026-06-26"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 72.3,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Programming",
+          "grade": 84.8,
+          "date": "2026-06-14"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sardor_782": {
+      "user_id": "user_39",
+      "username": "sardor_782",
+      "password": "sha256$99b0884cb4d964daa49d8eae959a707a$c6015bb1575be8e2fc672a0b6c30bcf14cbeb17a3102ca2e77658bec7276a15d",
+      "full_name": "Sardor Mirzayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU8669",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 56.4,
+          "date": "2026-06-01"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 85.7,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "English",
+          "grade": 84.1,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 67.3,
+          "date": "2026-06-25"
+        },
+        {
+          "subject": "Programming",
+          "grade": 51.1,
+          "date": "2026-06-15"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "sardor_348": {
+      "user_id": "user_40",
+      "username": "sardor_348",
+      "password": "sha256$0b78cb0445a5a7b1d4846a2271d077c5$eba6498ecb235abe5201bd4238cb630d48216c0a0eed452906f7eb59058467fc",
+      "full_name": "Sardor Karimov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU8294",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 92.1,
+          "date": "2026-06-08"
+        },
+        {
+          "subject": "Physics",
+          "grade": 95.6,
+          "date": "2026-06-22"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        }
+      ]
+    },
+    "shaxnoza_835": {
+      "user_id": "user_41",
+      "username": "shaxnoza_835",
+      "password": "sha256$8c7bc1e98294be79751dba6776601c27$f044e58589a18aaffcbc6c3e873d7455efa350a683724fae739e15a35fb24c19",
+      "full_name": "Shaxnoza Ahrorova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7124",
+      "class_group": "11-C",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 78.7,
+          "date": "2026-06-10"
+        },
+        {
+          "subject": "Programming",
+          "grade": 63.1,
+          "date": "2026-06-12"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        }
+      ]
+    },
+    "otabek_674": {
+      "user_id": "user_42",
+      "username": "otabek_674",
+      "password": "sha256$1f823d16f2c9d1c9cbcecacace3913eb$5db59f51c7440fd56cfa261031015c70e02eed263b47c2ede7fef308c4c6fb29",
+      "full_name": "Otabek Mirzayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU7904",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Mathematics",
+          "grade": 94.9,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 87.3,
+          "date": "2026-05-29"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        }
+      ]
+    },
+    "lola_651": {
+      "user_id": "user_43",
+      "username": "lola_651",
+      "password": "sha256$8ccf3754286d919bf683fa79448da564$164158a35180d086802147e4c27135f24f695fbc386d52a948b99bf475d05967",
+      "full_name": "Lola Ahrorova",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU6314",
+      "class_group": "9-A",
+      "grades": [
+        {
+          "subject": "Programming",
+          "grade": 81.4,
+          "date": "2026-06-25"
+        },
+        {
+          "subject": "Physics",
+          "grade": 90.7,
+          "date": "2026-06-11"
+        },
+        {
+          "subject": "Physics",
+          "grade": 83.4,
+          "date": "2026-06-09"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 77.8,
+          "date": "2026-06-01"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-18",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-17",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-16",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-15",
+          "status": "keldi"
+        }
+      ]
+    },
+    "sanjar_968": {
+      "user_id": "user_44",
+      "username": "sanjar_968",
+      "password": "sha256$285717fadd77f648fea4b2dfa02df863$f1d51b0e41d909cbaa9ff0d67599f52f1c1cda3274cf8eba95654f98bf9091e7",
+      "full_name": "Sanjar Mirzayev",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU2967",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "English",
+          "grade": 66.1,
+          "date": "2026-06-14"
+        },
+        {
+          "subject": "Programming",
+          "grade": 83.5,
+          "date": "2026-05-30"
+        },
+        {
+          "subject": "Syber Security",
+          "grade": 59.8,
+          "date": "2026-06-16"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "diyor_257": {
+      "user_id": "user_45",
+      "username": "diyor_257",
+      "password": "sha256$3d46aa256f7fa0003c2b6f0d3ecaaf50$b84619eb9a5cdc0d04f361f2f3b00a794273ee2b917382d7d25fe6ab5fb3b14b",
+      "full_name": "Diyor Eshonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU3384",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Full stack",
+          "grade": 89.8,
+          "date": "2026-06-04"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 92.9,
+          "date": "2026-06-24"
+        },
+        {
+          "subject": "Physics",
+          "grade": 82.4,
+          "date": "2026-06-17"
+        },
+        {
+          "subject": "Physics",
+          "grade": 59.3,
+          "date": "2026-06-14"
+        },
+        {
+          "subject": "Full stack",
+          "grade": 86.3,
+          "date": "2026-06-19"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-24",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-23",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-22",
+          "status": "sababli"
+        },
+        {
+          "date": "2026-06-21",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-20",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-19",
+          "status": "kelmadi"
+        }
+      ]
+    },
+    "rustam_465": {
+      "user_id": "user_46",
+      "username": "rustam_465",
+      "password": "sha256$b083ad0942bffb11d70b7d6fd11e80ee$ac3be7fa42253da851ac3bfa993fa38d49ca561c8129d1c2c370c6f7f4bf3e9b",
+      "full_name": "Rustam Eshonov",
+      "role": "student",
+      "created_at": "2026-06-28 12:57:23",
+      "student_id": "STU2118",
+      "class_group": "10-B",
+      "grades": [
+        {
+          "subject": "Physics",
+          "grade": 93.4,
+          "date": "2026-06-03"
+        },
+        {
+          "subject": "English",
+          "grade": 87.8,
+          "date": "2026-06-14"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 67.5,
+          "date": "2026-06-06"
+        },
+        {
+          "subject": "Mathematics",
+          "grade": 97.0,
+          "date": "2026-06-25"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "2026-06-28",
+          "status": "kelmadi"
+        },
+        {
+          "date": "2026-06-27",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-26",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-25",
+          "status": "keldi"
+        },
+        {
+          "date": "2026-06-24",
           "status": "sababli"
         }
       ]
@@ -223,7 +3153,18 @@
     "[2026-06-28 12:52:26] teacher: Davomat belgilandi: 240421 - kelmadi",
     "[2026-06-28 12:53:06] teacher: Davomat belgilandi: 240421 - keldi",
     "[2026-06-28 12:54:15] teacher: Davomat belgilandi: 240421 - keldi",
-    "[2026-06-28 12:54:15] teacher: Davomat belgilandi: 1234 - sababli"
+    "[2026-06-28 12:54:15] teacher: Davomat belgilandi: 1234 - sababli",
+    "[2026-06-28 12:54:37] teacher: Davomat belgilandi: 240421 - keldi",
+    "[2026-06-28 12:54:37] teacher: Davomat belgilandi: 1234 - keldi",
+    "[2026-06-28 12:54:40] teacher: Davomat belgilandi: 240421 - keldi",
+    "[2026-06-28 12:54:40] teacher: Davomat belgilandi: 1234 - kelmadi",
+    "[2026-06-28 12:54:44] teacher: Davomat belgilandi: 1234 - kelmadi",
+    "[2026-06-28 12:54:44] teacher: Davomat belgilandi: 240421 - keldi",
+    "[2026-06-28 12:54:46] teacher: Davomat belgilandi: 240421 - keldi",
+    "[2026-06-28 12:54:46] teacher: Davomat belgilandi: 1234 - kelmadi",
+    "[2026-06-28 12:56:15] teacher: Tizimdan chiqdi",
+    "[2026-06-28 12:56:26] Shahzoda: Tizimga kirdi",
+    "[2026-06-28 12:57:23] Tizim: 40 ta yangi klasslarga taqsimlangan fake talaba ma'lumotlari qo'shildi"
   ],
-  "last_updated": "2026-06-28 12:54:15"
+  "last_updated": "2026-06-28 12:57:23"
 }
