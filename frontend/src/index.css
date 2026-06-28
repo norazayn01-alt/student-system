@@ -1518,6 +1518,51 @@ th {
   vertical-align: middle;
 }
 
+/* Dropdown Grade Select Styling */
+.grade-select {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  font-size: 0.9rem;
+  width: 160px;
+  text-align: center;
+}
+
+.grade-select.select-default {
+  background: #f5f5f5;
+  color: var(--text-secondary);
+  border-color: var(--border);
+}
+
+.grade-select.select-pass {
+  background: #ffc107;
+  color: #ffffff;
+  border-color: #ffb300;
+}
+
+.grade-select.select-merit {
+  background: #8bc34a;
+  color: #ffffff;
+  border-color: #7cb342;
+}
+
+.grade-select.select-distinction {
+  background: #4caf50;
+  color: #ffffff;
+  border-color: #43a047;
+}
+
+.grade-select option {
+  background: #ffffff;
+  color: var(--text);
+  font-weight: normal;
+}
+
+
 
 
 

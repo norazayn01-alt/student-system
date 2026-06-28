@@ -27,6 +27,11 @@
           "subject": "Full stack",
           "grade": 100.0,
           "date": "2026-01-15"
+        },
+        {
+          "subject": "Programming",
+          "grade": 95.0,
+          "date": "2026-06-28"
         }
       ],
       "attendance": [
@@ -3171,7 +3176,8 @@
     "[2026-06-28 13:08:13] admin: Tizimga kirdi",
     "[2026-06-28 13:08:32] admin: Hisobot yaratildi: hisobot_20260628_130832.txt",
     "[2026-06-28 13:17:06] admin: Tizimdan chiqdi",
-    "[2026-06-28 13:17:17] teacher: Tizimga kirdi"
+    "[2026-06-28 13:17:17] teacher: Tizimga kirdi",
+    "[2026-06-28 13:20:15] teacher: Baho qo'shildi: 240421 - 95.0"
   ],
-  "last_updated": "2026-06-28 13:17:17"
+  "last_updated": "2026-06-28 13:20:15"
 }

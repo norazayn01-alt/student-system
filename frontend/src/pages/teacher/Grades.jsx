@@ -4,10 +4,10 @@ import { useAuth } from '../../context/AuthContext'
 import Alert from '../../components/Alert'
 
 const GRADE_VALUES = {
-  2: 55, // Pass - qoniqarsiz/qoniqarli pastki chegara
-  3: 70, // Pass - qoniqarli
-  4: 85, // Merit - yaxshi
-  5: 95, // Distinction - a'lo
+  2: 55, // Pass (2)
+  3: 70, // Pass (3)
+  4: 85, // Merit (4)
+  5: 95, // Distinction (5)
 }
 
 export default function TeacherGrades() {
@@ -16,7 +16,7 @@ export default function TeacherGrades() {
   const [selectedClass, setSelectedClass] = useState('9-A')
   const [subject, setSubject] = useState(user?.subject || 'Programming')
   
-  // Grade mapping state: { [student_id]: grade_number_value }
+  // Grades map state: { [student_id]: grade_number_value }
   const [gradesMap, setGradesMap] = useState({})
   
   const [error, setError] = useState('')
@@ -33,15 +33,29 @@ export default function TeacherGrades() {
   // Filter students by selected class group
   const classStudents = students.filter(s => s.class_group === selectedClass)
 
-  // Handle setting a grade level for a student
-  const selectGrade = (studentId, gradeNum) => {
-    setGradesMap(prev => ({
-      ...prev,
-      [studentId]: gradeNum
-    }))
+  // Handle grade select dropdown change
+  const handleGradeChange = (studentId, value) => {
+    setGradesMap(prev => {
+      const updated = { ...prev }
+      if (value === "") {
+        delete updated[studentId]
+      } else {
+        updated[studentId] = parseInt(value, 10)
+      }
+      return updated
+    })
   }
 
-  // Submit all marked grades to the backend
+  // Get style class for grade dropdown based on selection
+  const getGradeSelectClass = (val) => {
+    if (!val) return 'grade-select select-default'
+    if (val === 2 || val === 3) return 'grade-select select-pass'
+    if (val === 4) return 'grade-select select-merit'
+    if (val === 5) return 'grade-select select-distinction'
+    return 'grade-select select-default'
+  }
+
+  // Submit all marked grades to backend
   const handleBulkSubmit = async (e) => {
     e.preventDefault()
     setError('')
@@ -99,9 +113,9 @@ export default function TeacherGrades() {
               value={selectedClass} 
               onChange={(e) => {
                 setSelectedClass(e.target.value)
-                setGradesMap({}) // clear temporary state when class changes
+                setGradesMap({}) // clear selection on class change
               }}
-              style={{ padding: '0.4rem 0.8rem', borderRadius: '6px', border: '1px solid var(--border)' }}
+              style={{ padding: '0.4rem 0.8rem', borderRadius: '6px', border: '1px solid var(--border)', fontSize: '0.9rem', fontWeight: 'bold' }}
             >
               <option value="9-A">9-A sinf</option>
               <option value="10-B">10-B sinf</option>
@@ -111,20 +125,22 @@ export default function TeacherGrades() {
 
           <div>
             <label style={{ fontSize: '0.82rem', color: 'var(--muted)', display: 'block', marginBottom: '0.25rem' }}>
-              Fan:
+              Fanni tanlang:
             </label>
-            <input 
-              type="text"
+            <select 
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              required
-              style={{ padding: '0.4rem 0.8rem', borderRadius: '6px', border: '1px solid var(--border)', width: '180px' }}
-            />
+              style={{ padding: '0.4rem 0.8rem', borderRadius: '6px', border: '1px solid var(--border)', fontSize: '0.9rem', fontWeight: 'bold', width: '180px' }}
+            >
+              <option value="Programming">Programming</option>
+              <option value="Full stack">Full stack</option>
+              <option value="Syber Security">Syber Security</option>
+            </select>
           </div>
         </div>
 
         <div className="muted" style={{ fontSize: '0.9rem' }}>
-          Foydalanuvchi: <strong>{user?.full_name}</strong> ({user?.subject || 'Barcha fanlar'})
+          O'qituvchi: <strong>{user?.full_name}</strong> ({user?.subject || 'Barcha fanlar'})
         </div>
       </div>
 
@@ -136,7 +152,7 @@ export default function TeacherGrades() {
               <th>Talaba ismi</th>
               <th>Talaba ID</th>
               <th>Joriy o'rtacha baho</th>
-              <th style={{ textAlign: 'center', width: '320px' }}>Yangi baho belgilash (2 - 5)</th>
+              <th style={{ textAlign: 'center', width: '220px' }}>Yangi baho (2 - 5)</th>
             </tr>
           </thead>
           <tbody>
@@ -148,7 +164,7 @@ export default function TeacherGrades() {
               </tr>
             ) : (
               classStudents.map((s) => {
-                const currentGrade = gradesMap[s.student_id]
+                const currentGrade = gradesMap[s.student_id] || ""
 
                 return (
                   <tr key={s.student_id}>
@@ -160,40 +176,17 @@ export default function TeacherGrades() {
                       </span>
                     </td>
                     <td style={{ display: 'flex', justifyContent: 'center' }}>
-                      <div className="grade-btn-group">
-                        <button
-                          type="button"
-                          className={`grade-btn pass-2 ${currentGrade === 2 ? 'active' : ''}`}
-                          onClick={() => selectGrade(s.student_id, 2)}
-                          title="Pass (Baho: 2 - Qoniqarsiz)"
-                        >
-                          Pass (2)
-                        </button>
-                        <button
-                          type="button"
-                          className={`grade-btn pass-3 ${currentGrade === 3 ? 'active' : ''}`}
-                          onClick={() => selectGrade(s.student_id, 3)}
-                          title="Pass (Baho: 3 - Qoniqarli)"
-                        >
-                          Pass (3)
-                        </button>
-                        <button
-                          type="button"
-                          className={`grade-btn merit-4 ${currentGrade === 4 ? 'active' : ''}`}
-                          onClick={() => selectGrade(s.student_id, 4)}
-                          title="Merit (Baho: 4 - Yaxshi)"
-                        >
-                          Merit (4)
-                        </button>
-                        <button
-                          type="button"
-                          className={`grade-btn distinction-5 ${currentGrade === 5 ? 'active' : ''}`}
-                          onClick={() => selectGrade(s.student_id, 5)}
-                          title="Distinction (Baho: 5 - A'lo)"
-                        >
-                          Distinction (5)
-                        </button>
-                      </div>
+                      <select
+                        value={currentGrade}
+                        onChange={(e) => handleGradeChange(s.student_id, e.target.value)}
+                        className={getGradeSelectClass(currentGrade)}
+                      >
+                        <option value="">- Baholash -</option>
+                        <option value="2">Pass (2)</option>
+                        <option value="3">Pass (3)</option>
+                        <option value="4">Merit (4)</option>
+                        <option value="5">Distinction (5)</option>
+                      </select>
                     </td>
                   </tr>
                 )
