@@ -149,44 +149,25 @@ input, select {
   font-family: monospace;
 }
 
-/* ── App Header Bar (Student Enrollment Management System) ───── */
-.app-layout {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
+/* ── Header Bar ──────────────────────────────────────────────── */
 .app-header {
-  height: 60px;
+  height: 56px;
   background: #ffffff;
   border-bottom: 1px solid var(--border);
-  display: grid;
-  grid-template-columns: 280px 1fr auto;
+  display: flex;
   align-items: center;
-  padding: 0 1.5rem;
+  padding: 0 1.25rem;
   position: sticky;
   top: 0;
   z-index: 100;
+  gap: 1rem;
 }
 
 .header-left {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
-}
-
-.hamburger-btn {
-  color: var(--text-secondary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.35rem;
-  border-radius: var(--radius);
-  transition: background 0.15s;
-}
-
-.hamburger-btn:hover {
-  background: var(--bg);
+  gap: 0.65rem;
+  flex-shrink: 0;
 }
 
 .puzzle-logo {
@@ -207,51 +188,204 @@ input, select {
 }
 
 .system-title span {
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   color: var(--text-secondary);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 500;
 }
 
+/* ── Header Center: Nav Links + Dropdown Selectors ───────────── */
 .header-center {
   display: flex;
-  justify-content: start;
-  padding-left: 2rem;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 0;
+  padding-left: 0.75rem;
 }
 
-.process-selector {
+.header-nav-links {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
-  background: var(--bg);
-  padding: 0.35rem 0.75rem;
+  gap: 0.15rem;
+}
+
+.header-nav-item {
+  padding: 0.4rem 0.75rem;
   border-radius: var(--radius);
-  border: 1px solid var(--border);
-}
-
-.process-label {
-  font-size: 0.75rem;
   color: var(--text-secondary);
+  font-size: 0.82rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
+  transition: all 0.15s ease;
+  white-space: nowrap;
 }
 
-.process-dropdown {
+.header-nav-item:hover {
+  color: var(--navy-dark);
+  background: var(--bg);
+}
+
+.header-nav-item.active {
+  color: var(--primary);
+  background: rgba(27, 136, 229, 0.08);
+}
+
+.header-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--border);
+  margin: 0 0.35rem;
+  flex-shrink: 0;
+}
+
+.header-dropdowns {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* ── Navbar Dropdown Buttons & Menus ─────────────────────────── */
+.navbar-dropdown-wrap {
+  position: relative;
+}
+
+.navbar-dropdown-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
   background: transparent;
-  border: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.navbar-dropdown-btn:hover {
+  background: var(--bg);
+  color: var(--navy-dark);
+}
+
+.navbar-dropdown-btn.open {
+  background: var(--bg);
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+.navbar-dropdown-btn .chevron {
+  transition: transform 0.2s ease;
+  opacity: 0.5;
+}
+
+.navbar-dropdown-btn.open .chevron {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
+.navbar-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 240px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 0.4rem;
+  z-index: 200;
+  animation: dropdownFadeIn 0.18s ease;
+}
+
+@keyframes dropdownFadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.navbar-dropdown-header {
+  padding: 0.5rem 0.65rem 0.35rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+}
+
+.navbar-dropdown-empty {
+  padding: 1rem 0.65rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.navbar-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  transition: background 0.12s ease;
+  cursor: default;
+}
+
+.navbar-dropdown-item:hover {
+  background: var(--bg);
+}
+
+.dropdown-item-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--navy-light);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.dropdown-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.dropdown-item-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--navy-dark);
+}
+
+.dropdown-item-sub {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.dropdown-item-badge {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius);
+  background: rgba(27, 136, 229, 0.08);
+  color: var(--primary);
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--navy-dark);
-  cursor: pointer;
-  outline: none;
 }
 
+.dropdown-item-badge.subject {
+  background: rgba(76, 175, 80, 0.08);
+  color: #2e7d32;
+}
+
+/* ── Header Right ────────────────────────────────────────────── */
 .header-right {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1rem;
+  flex-shrink: 0;
 }
 
 .icon-link {
@@ -259,7 +393,7 @@ input, select {
   align-items: center;
   gap: 0.4rem;
   color: var(--text-secondary);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
   transition: color 0.15s;
 }
@@ -272,7 +406,7 @@ input, select {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding-left: 1rem;
+  padding-left: 0.75rem;
   border-left: 1px solid var(--border);
 }
 
@@ -292,6 +426,37 @@ input, select {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--text);
+}
+
+.header-logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.header-logout-btn:hover {
+  color: var(--danger);
+  background: #fff5f5;
+}
+
+/* ── No-Sidebar Layout ───────────────────────────────────────── */
+.app-layout.no-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-layout.no-sidebar .app-content.full-width {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  background: var(--bg);
 }
 
 /* ── Split Body Layout ────────────────────────────────────────── */
@@ -1154,25 +1319,16 @@ th {
 /* ── Responsive Styling ──────────────────────────────────────── */
 @media (max-width: 900px) {
   .app-header {
-    grid-template-columns: 1fr auto;
-    padding: 0 1rem;
+    padding: 0 0.75rem;
+    gap: 0.5rem;
   }
 
   .header-center {
-    display: none; /* Hide selector on mobile */
+    display: none;
   }
 
-  .shell-body {
-    grid-template-columns: 1fr;
-  }
-
-  .app-sidebar {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .sidebar-links {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .app-layout.no-sidebar .app-content.full-width {
+    padding: 1rem;
   }
 
   .dashboard-split-grid {
@@ -1192,6 +1348,14 @@ th {
     width: 100%;
     border-top: 1px solid rgba(255, 255, 255, 0.15);
     padding-top: 1.25rem;
+  }
+
+  .icon-link span {
+    display: none;
+  }
+
+  .profile-name {
+    display: none;
   }
 }
 
