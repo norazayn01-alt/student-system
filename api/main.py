@@ -140,35 +140,6 @@ def health_check():
     return {"status": "ok", "users_count": len(storage.users)}
 
 
-@app.get("/api/metadata")
-def get_metadata(user: User = Depends(get_current_user)):
-    """Return teachers, class groups, and subjects for navbar dropdowns."""
-    teachers = []
-    groups = set()
-    subjects = set()
-    for u in storage.users.values():
-        if isinstance(u, dict):
-            role = u.get("role", "")
-            if role == "teacher":
-                teachers.append({
-                    "username": u.get("username", ""),
-                    "full_name": u.get("full_name", ""),
-                    "subject": u.get("subject", ""),
-                })
-                if u.get("subject"):
-                    subjects.add(u["subject"])
-            if u.get("class_group"):
-                groups.add(u["class_group"])
-            for g in u.get("grades", []):
-                if g.get("subject"):
-                    subjects.add(g["subject"])
-    return {
-        "teachers": teachers,
-        "groups": sorted(groups),
-        "subjects": sorted(subjects),
-    }
-
-
 @app.post("/api/auth/login", response_model=TokenResponse)
 def login(data: LoginRequest):
     try:

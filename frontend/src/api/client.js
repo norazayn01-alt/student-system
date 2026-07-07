@@ -40,7 +40,6 @@ export const api = {
   logout: () => request('/auth/logout', { method: 'POST' }),
 
   getMe: () => request('/auth/me'),
-  getMetadata: () => request('/metadata'),
 
   // Admin
   getUsers: () => request('/admin/users'),
